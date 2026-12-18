@@ -1,0 +1,16 @@
+{
+ "name": "Coway Mall Việt Nam",
+ "short_name": "Coway Mall",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#0066cc",
+ "lang": "vi",
+ "icons": [
+  {
+   "src": "assets/img/brand/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

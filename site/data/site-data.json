@@ -1,0 +1,4161 @@
+{
+ "_version": "1797550418",
+ "settings": {
+  "siteName": "Coway Mall Việt Nam",
+  "siteTagline": "Đại lý chính hãng Coway – Máy lọc nước & lọc không khí Hàn Quốc",
+  "logo": "",
+  "logoText": "Coway",
+  "logoSub": "MALL VIỆT NAM",
+  "logoWhite": "",
+  "favicon": "assets/img/brand/favicon.svg",
+  "hotline": "1800 556 892",
+  "hotlineLabel": "Tư vấn chuyên gia",
+  "workingHours": "Thứ 2 – Thứ 6: 08:00 – 17:30",
+  "zalo": "https://zalo.me/",
+  "messenger": "",
+  "email": "cs@cowayvina.com.vn",
+  "facebook": "https://www.facebook.com/CowayVinaMall/",
+  "youtube": "https://www.youtube.com/@CowayVina",
+  "instagram": "https://www.instagram.com/cowayvina.official/",
+  "tiktok": "https://www.tiktok.com/@cowayvina.official",
+  "shopee": "https://shopee.vn/cowayvina_official_store",
+  "companyName": "Công ty TNHH Coway Vina",
+  "taxCode": "0109276253",
+  "representative": "",
+  "address": "Tầng 9, Tòa nhà Phượng Long 2, 16 Nguyễn Trường Tộ, Phường Xóm Chiếu, TP. Hồ Chí Minh",
+  "footerNote": "Website không thu tiền trực tuyến. Thanh toán được thực hiện sau khi xác nhận đơn hàng với chuyên viên. Giá bán, giá thuê mang tính tham khảo và có thể thay đổi.",
+  "copyright": "© 2026 Coway Mall Việt Nam. All rights reserved.",
+  "primaryColor": "#0066cc",
+  "primaryDark": "#003f7f",
+  "accentColor": "#00b2e3",
+  "ctaColor": "#ff5a36",
+  "textColor": "#111827",
+  "bgColor": "#ffffff",
+  "softBg": "#f5f7fa",
+  "fontFamily": "Be Vietnam Pro",
+  "radius": 16,
+  "noticeVisible": true,
+  "noticeText": "Ưu đãi tháng 12: Miễn phí lắp đặt khi đăng ký thuê máy lọc nước",
+  "noticeLink": "khuyen-mai.html",
+  "noticeBg": "#0b2545",
+  "popupVisible": false,
+  "popupTitle": "Ưu đãi đặc biệt",
+  "popupImage": "assets/img/promo/p1.svg",
+  "popupContent": "Đăng ký tư vấn hôm nay để nhận ưu đãi tốt nhất.",
+  "popupLink": "#tu-van",
+  "consultantName": "Chuyên viên Coway Mall",
+  "consultantTitle": "Tư vấn 1:1 miễn phí",
+  "consultantPhoto": "assets/img/brand/consultant.svg",
+  "searchRecommended": [
+   "VILLAEM 3",
+   "AIS làm đá",
+   "Máy lọc nước nóng lạnh",
+   "PLATFORM 600",
+   "Thuê máy"
+  ],
+  "searchPopular": [
+   "Máy lọc nước",
+   "Máy lọc không khí",
+   "CORE",
+   "STORM",
+   "Heart Service"
+  ],
+  "showRecentLeads": true,
+  "notifyEmail": "",
+  "siteUrl": "https://example.com",
+  "seoTitle": "Coway Mall Việt Nam – Máy lọc nước, máy lọc không khí Coway chính hãng",
+  "seoDescription": "Mua và thuê máy lọc nước RO, máy lọc nước làm đá, máy lọc không khí Coway chính hãng Hàn Quốc. Tư vấn miễn phí, lắp đặt tận nơi, Cody chăm sóc định kỳ.",
+  "seoKeywords": "máy lọc nước coway, máy lọc không khí coway, thuê máy lọc nước, coway việt nam",
+  "ogImage": "assets/img/og/home.jpg",
+  "gaId": "",
+  "floatCall": true,
+  "floatZalo": true,
+  "floatMessenger": false,
+  "floatConsult": true,
+  "rentalNote": "Phí thuê đã bao gồm lắp đặt, thay lõi định kỳ và chăm sóc tại nhà bởi Cody."
+ },
+ "sections": [
+  {
+   "id": "hero",
+   "type": "hero",
+   "order": 1,
+   "visible": true,
+   "title": "",
+   "subtitle": "",
+   "bgColor": "",
+   "bgImage": "",
+   "textColor": ""
+  },
+  {
+   "id": "categories",
+   "type": "categories",
+   "order": 2,
+   "visible": true,
+   "title": "",
+   "subtitle": "",
+   "bgColor": "#ffffff",
+   "bgImage": "",
+   "textColor": "",
+   "items": [
+    {
+     "icon": "drop",
+     "label": "Water Care",
+     "sub": "Máy lọc nước",
+     "link": "danh-muc/may-loc-nuoc.html"
+    },
+    {
+     "icon": "wind",
+     "label": "Air Care",
+     "sub": "Máy lọc không khí",
+     "link": "danh-muc/may-loc-khong-khi.html"
+    },
+    {
+     "icon": "calendar",
+     "label": "Rental",
+     "sub": "Thuê máy theo tháng",
+     "link": "#tu-van"
+    },
+    {
+     "icon": "tools",
+     "label": "Heart Service",
+     "sub": "Chăm sóc tận nhà",
+     "link": "chinh-sach.html#heart-service"
+    },
+    {
+     "icon": "gift",
+     "label": "Event",
+     "sub": "Ưu đãi tháng này",
+     "link": "khuyen-mai.html"
+    }
+   ]
+  },
+  {
+   "id": "best",
+   "type": "best",
+   "order": 3,
+   "visible": true,
+   "eyebrow": "CATEGORY'S BEST",
+   "title": "Sản phẩm bán chạy theo danh mục",
+   "subtitle": "Được khách hàng lựa chọn nhiều nhất tại Coway Mall",
+   "bgColor": "#f5f7fa",
+   "bgImage": "",
+   "textColor": ""
+  },
+  {
+   "id": "special",
+   "type": "special",
+   "order": 4,
+   "visible": true,
+   "eyebrow": "COWAY × SPECIAL ITEM",
+   "title": "Máy lọc nước làm đá AIS",
+   "subtitle": "Một chạm — nước nóng, nước lạnh, đá viên tinh khiết",
+   "bgColor": "#0f2a4a",
+   "bgImage": "assets/img/banners/special-bg.svg",
+   "textColor": "light",
+   "productId": "ais-chpi-7520l-w",
+   "points": [
+    "Đá làm trực tiếp từ nước lọc RO",
+    "UV kép tiệt trùng khoang đá và vòi",
+    "Làm lạnh kép riêng cho nước và đá"
+   ]
+  },
+  {
+   "id": "finder",
+   "type": "finder",
+   "order": 5,
+   "visible": true,
+   "eyebrow": "PRODUCT FINDER",
+   "title": "Tìm sản phẩm phù hợp trong 10 giây",
+   "subtitle": "Chọn nhu cầu, chúng tôi gợi ý ngay",
+   "bgColor": "#ffffff",
+   "bgImage": "",
+   "textColor": "",
+   "needs": {
+    "may-loc-nuoc": [
+     {
+      "label": "nóng – lạnh – thường",
+      "tag": "nong-lanh"
+     },
+     {
+      "label": "làm đá",
+      "tag": "lam-da"
+     },
+     {
+      "label": "nước thường giá tốt",
+      "tag": "gia-tot"
+     },
+     {
+      "label": "tiệt trùng UV",
+      "tag": "uv"
+     }
+    ],
+    "may-loc-khong-khi": [
+     {
+      "label": "phòng ngủ êm ái",
+      "tag": "phong-ngu"
+     },
+     {
+      "label": "khử mùi, thú cưng",
+      "tag": "mui"
+     },
+     {
+      "label": "lọc bụi mịn PM2.5",
+      "tag": "pm25"
+     },
+     {
+      "label": "giá tốt",
+      "tag": "gia-tot"
+     }
+    ]
+   },
+   "spaces": {
+    "may-loc-nuoc": [
+     {
+      "label": "gia đình 1–2 người",
+      "tag": "it-nguoi"
+     },
+     {
+      "label": "gia đình 3–5 người",
+      "tag": "gia-dinh"
+     },
+     {
+      "label": "gia đình đông người",
+      "tag": "gia-dinh-lon"
+     },
+     {
+      "label": "văn phòng",
+      "tag": "van-phong"
+     }
+    ],
+    "may-loc-khong-khi": [
+     {
+      "label": "phòng dưới 35 m²",
+      "tag": "phong-nho"
+     },
+     {
+      "label": "phòng 35–50 m²",
+      "tag": "phong-vua"
+     },
+     {
+      "label": "không gian trên 50 m²",
+      "tag": "phong-lon"
+     },
+     {
+      "label": "văn phòng, doanh nghiệp",
+      "tag": "van-phong"
+     }
+    ]
+   }
+  },
+  {
+   "id": "benefits",
+   "type": "benefits",
+   "order": 6,
+   "visible": true,
+   "eyebrow": "COWAY OFFICIAL PARTNER",
+   "title": "Đặc quyền khi mua tại Coway Mall",
+   "subtitle": "",
+   "bgColor": "#f5f7fa",
+   "bgImage": "",
+   "textColor": "",
+   "items": [
+    {
+     "num": "01",
+     "title": "Chi phí ↓ GIẢM",
+     "desc": "Thuê theo tháng, không phải trả trước khoản lớn. Phí thuê đã gồm thay lõi và chăm sóc định kỳ.",
+     "image": "assets/img/benefit/b1.svg"
+    },
+    {
+     "num": "02",
+     "title": "Ưu đãi ＋ THÊM",
+     "desc": "Ưu đãi dành riêng cho khách hàng đăng ký mới qua Coway Mall, cập nhật hằng tháng.",
+     "image": "assets/img/benefit/b2.svg"
+    },
+    {
+     "num": "03",
+     "title": "Hài lòng ↑ CAO",
+     "desc": "Chuyên viên tư vấn 1:1, lắp đặt tận nơi, Cody chăm sóc định kỳ suốt thời gian sử dụng.",
+     "image": "assets/img/benefit/b3.svg"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "type": "tech",
+   "order": 7,
+   "visible": true,
+   "eyebrow": "COWAY TECHNOLOGY",
+   "title": "Công nghệ làm nên khác biệt",
+   "subtitle": "Hơn 30 năm nghiên cứu nước và không khí sạch từ Hàn Quốc",
+   "bgColor": "#ffffff",
+   "bgImage": "",
+   "textColor": "",
+   "items": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Tiệt trùng UV-C",
+     "desc": "Đèn UV-C khử khuẩn định kỳ đường dẫn nước và vòi, hạn chế vi khuẩn như E. coli, S. aureus, P. aeruginosa tái nhiễm ở điểm cuối.",
+     "image": "assets/img/tech/uv.svg",
+     "icon": "uv"
+    },
+    {
+     "title": "Đá sạch từ nước RO",
+     "desc": "Đá được làm trực tiếp từ nước đã lọc RO, khoang đá và vòi được tiệt trùng UV định kỳ, cho viên đá trong và sạch.",
+     "image": "assets/img/tech/ice.svg",
+     "icon": "ice"
+    },
+    {
+     "title": "Màng lọc HEPA",
+     "desc": "Màng HEPA giữ lại bụi siêu mịn, phấn hoa, lông thú và vi khuẩn kích thước rất nhỏ, mang lại không khí trong lành cho cả gia đình.",
+     "image": "assets/img/tech/hepa.svg",
+     "icon": "filter"
+    },
+    {
+     "title": "Cảm biến bụi & ánh sáng",
+     "desc": "Cảm biến đo nồng độ bụi theo thời gian thực, tự điều chỉnh tốc độ quạt; cảm biến ánh sáng chuyển sang chế độ ngủ khi tắt đèn.",
+     "image": "assets/img/tech/sensor.svg",
+     "icon": "sensor"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ]
+  },
+  {
+   "id": "stats",
+   "type": "stats",
+   "order": 8,
+   "visible": true,
+   "eyebrow": "WHY COWAY",
+   "title": "Vì sao nên chọn Coway",
+   "subtitle": "",
+   "bgColor": "#0b2545",
+   "bgImage": "assets/img/banners/stats-bg.svg",
+   "textColor": "light",
+   "items": [
+    {
+     "value": 1989,
+     "suffix": "",
+     "label": "Năm thành lập tại Hàn Quốc"
+    },
+    {
+     "value": 30,
+     "suffix": "+",
+     "label": "Năm kinh nghiệm về nước & không khí sạch"
+    },
+    {
+     "value": 15,
+     "suffix": "",
+     "label": "Dòng máy đang phân phối tại Việt Nam"
+    },
+    {
+     "value": 4,
+     "suffix": "",
+     "label": "Showroom tại Hà Nội & TP. Hồ Chí Minh"
+    }
+   ]
+  },
+  {
+   "id": "reviews",
+   "type": "reviews",
+   "order": 9,
+   "visible": true,
+   "eyebrow": "BEST REVIEW",
+   "title": "Khách hàng nói gì về Coway",
+   "subtitle": "",
+   "bgColor": "#f5f7fa",
+   "bgImage": "",
+   "textColor": ""
+  },
+  {
+   "id": "promos",
+   "type": "promos",
+   "order": 10,
+   "visible": true,
+   "eyebrow": "BENEFITS",
+   "title": "Ưu đãi tháng này",
+   "subtitle": "",
+   "bgColor": "#ffffff",
+   "bgImage": "",
+   "textColor": ""
+  },
+  {
+   "id": "news",
+   "type": "news",
+   "order": 11,
+   "visible": true,
+   "eyebrow": "COWAY STORY",
+   "title": "Kiến thức & Tin tức",
+   "subtitle": "",
+   "bgColor": "#f5f7fa",
+   "bgImage": "",
+   "textColor": ""
+  },
+  {
+   "id": "faq",
+   "type": "faq",
+   "order": 12,
+   "visible": true,
+   "eyebrow": "FAQ",
+   "title": "Câu hỏi thường gặp",
+   "subtitle": "",
+   "bgColor": "#ffffff",
+   "bgImage": "",
+   "textColor": ""
+  },
+  {
+   "id": "consult",
+   "type": "consult",
+   "order": 13,
+   "visible": true,
+   "eyebrow": "FREE CONSULTING",
+   "title": "Đăng ký tư vấn miễn phí",
+   "subtitle": "Chuyên viên sẽ gọi lại trong giờ làm việc để tư vấn sản phẩm và chi phí phù hợp nhất.",
+   "bgColor": "#e8f1fb",
+   "bgImage": "assets/img/banners/consult-bg.svg",
+   "textColor": ""
+  }
+ ],
+ "banners": [
+  {
+   "id": "b1",
+   "order": 1,
+   "visible": true,
+   "eyebrow": "NEW · VILLAEM 3",
+   "title": "Nước đúng nhiệt độ\ncho từng khoảnh khắc",
+   "desc": "4 chế độ, 6 mức nhiệt, tiệt trùng UV-C. Thuê chỉ từ 830.000₫/tháng.",
+   "btnText": "Xem VILLAEM 3",
+   "link": "san-pham/villaem-3-chp-7320l-g.html",
+   "image": "assets/img/banners/hero-villaem3.svg",
+   "imageMobile": "",
+   "bgColor": "#e8f1fb",
+   "textColor": "dark"
+  },
+  {
+   "id": "b2",
+   "order": 2,
+   "visible": true,
+   "eyebrow": "PREMIUM · AIS",
+   "title": "Đá sạch từ nước RO\nngay tại căn bếp",
+   "desc": "Máy lọc nước làm đá với UV kép cho khoang đá và vòi.",
+   "btnText": "Khám phá AIS",
+   "link": "san-pham/ais-chpi-7520l-w.html",
+   "image": "assets/img/banners/hero-ais.svg",
+   "imageMobile": "",
+   "bgColor": "#0f2a4a",
+   "textColor": "light"
+  },
+  {
+   "id": "b3",
+   "order": 3,
+   "visible": true,
+   "eyebrow": "AIR CARE",
+   "title": "Hít thở trong lành\nmỗi ngày",
+   "desc": "Máy lọc không khí HEPA cho phòng ngủ đến văn phòng 99 m².",
+   "btnText": "Chọn máy lọc khí",
+   "link": "danh-muc/may-loc-khong-khi.html",
+   "image": "assets/img/banners/hero-air.svg",
+   "imageMobile": "",
+   "bgColor": "#eaf6f2",
+   "textColor": "dark"
+  },
+  {
+   "id": "b4",
+   "order": 4,
+   "visible": true,
+   "eyebrow": "HEART SERVICE",
+   "title": "Thuê máy – Cody chăm sóc\ntận nhà định kỳ",
+   "desc": "Không trả trước khoản lớn, thay lõi và vệ sinh định kỳ đã bao gồm.",
+   "btnText": "Nhận tư vấn miễn phí",
+   "link": "#tu-van",
+   "image": "assets/img/banners/hero-service.svg",
+   "imageMobile": "",
+   "bgColor": "#fff4ea",
+   "textColor": "dark"
+  }
+ ],
+ "categories": [
+  {
+   "id": "may-loc-nuoc",
+   "slug": "may-loc-nuoc",
+   "name": "Máy lọc nước",
+   "eng": "WATER CARE",
+   "icon": "drop",
+   "image": "assets/img/banners/cat-water.svg",
+   "desc": "Máy lọc nước RO nóng – lạnh – thường, làm đá, máy đứng cho gia đình và văn phòng.",
+   "order": 1,
+   "visible": true
+  },
+  {
+   "id": "may-loc-khong-khi",
+   "slug": "may-loc-khong-khi",
+   "name": "Máy lọc không khí",
+   "eng": "AIR CARE",
+   "icon": "wind",
+   "image": "assets/img/banners/cat-air.svg",
+   "desc": "Máy lọc không khí HEPA cho phòng ngủ, phòng khách, văn phòng tới 99 m².",
+   "order": 2,
+   "visible": true
+  }
+ ],
+ "products": [
+  {
+   "id": "villaem-3-chp-7320l-g",
+   "slug": "villaem-3-chp-7320l-g",
+   "visible": true,
+   "order": 1,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/villaem-3-chp-7320l-g/main.svg",
+   "gallery": [
+    "assets/img/products/villaem-3-chp-7320l-g/main.svg",
+    "assets/img/products/villaem-3-chp-7320l-g/scene.svg",
+    "assets/img/products/villaem-3-chp-7320l-g/detail.svg",
+    "assets/img/products/villaem-3-chp-7320l-g/filter.svg"
+   ],
+   "ogImage": "assets/img/og/villaem-3-chp-7320l-g.jpg",
+   "video": "",
+   "featured": true,
+   "bestRank": 1,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway VILLAEM 3 CHP-7320L (G)",
+   "shortName": "VILLAEM 3",
+   "model": "CHP-7320L (G)",
+   "colorName": "Xám",
+   "badges": [
+    "BEST",
+    "NEW"
+   ],
+   "price": 30800000,
+   "rental": 830000,
+   "hs1": 3540000,
+   "hs2": 7080000,
+   "colors": [
+    {
+     "name": "Xám",
+     "hex": "#8b9096",
+     "slug": "villaem-3-chp-7320l-g"
+    },
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "villaem-3-chp-7320l-w"
+    }
+   ],
+   "summary": "Thế hệ kế nhiệm VILLAEM 2 với 4 chế độ Nóng – Ấm – Thường – Lạnh, 6 mức nhiệt từ 40 đến 95°C và tiệt trùng UV-C. Thân máy nhỏ gọn hơn 8% nhưng bình nóng lớn hơn 1,5 lít.",
+   "expertComment": "Lựa chọn cân bằng nhất cho gia đình 3–5 người: đủ nóng pha trà, đủ ấm pha sữa, đủ lạnh giải khát.",
+   "hashtags": [
+    "#4ChếĐộNước",
+    "#UV-C",
+    "#48TổHợp",
+    "#WQA_NSF"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "warm",
+     "label": "Ấm"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "uv",
+     "label": "UV-C"
+    }
+   ],
+   "highlights": [
+    "Lọc RO 5 cấp qua 3 lõi, khe lọc 0,0001 µm",
+    "Tiệt trùng UV-C diệt 99,9% E. coli, S. aureus, P. aeruginosa",
+    "6 mức nhiệt nóng/ấm: 40 – 50 – 60 – 70 – 80 – 95°C",
+    "Lấy nước định lượng 120 / 250 / 500 / 1000 ml hoặc liên tục",
+    "Khóa trẻ em kép cho nước nóng và ấm",
+    "Bảng điều khiển LED cảm ứng với 48 tổ hợp nhiệt độ – dung tích"
+   ],
+   "tags": [
+    "nong-lanh",
+    "uv",
+    "gia-dinh",
+    "dinh-luong",
+    "de-ban"
+   ],
+   "details": [
+    {
+     "title": "Gọn hơn, nóng nhiều hơn",
+     "desc": "So với VILLAEM 2, thân máy nhỏ hơn 8% trong khi bình nước nóng tăng thêm 1,5 lít — đủ cho cả nhà pha trà, nấu mì hay pha sữa liên tục.",
+     "image": "assets/img/products/villaem-3-chp-7320l-g/scene.svg"
+    },
+    {
+     "title": "48 tổ hợp chỉ với một chạm",
+     "desc": "Chọn 6 mức nhiệt và 5 mức dung tích trên màn hình cảm ứng LED. Máy tự rót đúng lượng nước cần, không tràn ly, không lãng phí.",
+     "image": "assets/img/products/villaem-3-chp-7320l-g/detail.svg"
+    },
+    {
+     "title": "Lọc RO 5 cấp – uống trực tiếp",
+     "desc": "Ba lõi Plus Neo-sense, RO và Plus Inno-sense phối hợp loại bỏ cặn, clo, kim loại nặng và vi sinh vật, giữ lại vị nước tươi mát.",
+     "image": "assets/img/products/villaem-3-chp-7320l-g/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Tiệt trùng UV-C",
+     "desc": "Đèn UV-C khử khuẩn định kỳ đường dẫn nước và vòi, hạn chế vi khuẩn như E. coli, S. aureus, P. aeruginosa tái nhiễm ở điểm cuối.",
+     "image": "assets/img/tech/uv.svg",
+     "icon": "uv"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Tiết kiệm điện thông minh",
+     "desc": "Chế độ ECO kết hợp cảm biến ánh sáng tự giảm hoạt động làm nóng, làm lạnh khi phòng tối hoặc ít sử dụng.",
+     "image": "assets/img/tech/eco.svg",
+     "icon": "eco"
+    },
+    {
+     "title": "Chứng nhận quốc tế",
+     "desc": "Hệ thống lọc được chứng nhận theo tiêu chuẩn NSF/ANSI về hiệu quả lọc và an toàn vật liệu tiếp xúc nước.",
+     "image": "assets/img/tech/nsf.svg",
+     "icon": "badge"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHP-7320L"
+    },
+    {
+     "label": "Màu sắc",
+     "value": "Xám (G) / Trắng (W)"
+    },
+    {
+     "label": "Phương thức lọc",
+     "value": "RO – 5 cấp lọc, 3 lõi"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nóng / Ấm / Thường / Lạnh"
+    },
+    {
+     "label": "Nhiệt độ nóng – ấm",
+     "value": "40, 50, 60, 70, 80, 95°C"
+    },
+    {
+     "label": "Dung tích lấy nước",
+     "value": "120 / 250 / 500 / 1000 ml, liên tục"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "Thường 6,1 L · Lạnh 2,6 L · Nóng 2,7 L (tổng 11,4 L)"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "310 × 523 × 520 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "19 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Lạnh 0,7 A · Nóng 670–800 W · Tổng 790–920 W"
+    },
+    {
+     "label": "Chứng nhận",
+     "value": "WQA, NSF"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense (Lọc thô + Than hoạt tính trước)",
+     "stage": "1–2",
+     "cycle": "6 tháng",
+     "price": 300000,
+     "desc": "Loại bỏ cặn bẩn, cát, rỉ sét, clo và VOCs."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn, vi sinh vật."
+    },
+    {
+     "name": "Plus Inno-sense (Than hoạt tính sau + Lọc tinh)",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 470000,
+     "desc": "Khử mùi, cải thiện vị nước, loại bỏ clo và VOCs."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "villaem-3-chp-7320l-w",
+   "slug": "villaem-3-chp-7320l-w",
+   "visible": true,
+   "order": 2,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/villaem-3-chp-7320l-w/main.svg",
+   "gallery": [
+    "assets/img/products/villaem-3-chp-7320l-w/main.svg",
+    "assets/img/products/villaem-3-chp-7320l-w/scene.svg",
+    "assets/img/products/villaem-3-chp-7320l-w/detail.svg",
+    "assets/img/products/villaem-3-chp-7320l-w/filter.svg"
+   ],
+   "ogImage": "assets/img/og/villaem-3-chp-7320l-w.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 0,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway VILLAEM 3 CHP-7320L (W)",
+   "shortName": "VILLAEM 3",
+   "model": "CHP-7320L (W)",
+   "colorName": "Trắng",
+   "badges": [
+    "BEST"
+   ],
+   "price": 30800000,
+   "rental": 830000,
+   "hs1": 3540000,
+   "hs2": 7080000,
+   "colors": [
+    {
+     "name": "Xám",
+     "hex": "#8b9096",
+     "slug": "villaem-3-chp-7320l-g"
+    },
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "villaem-3-chp-7320l-w"
+    }
+   ],
+   "summary": "Phiên bản màu Trắng tinh tế của VILLAEM 3: 4 chế độ nước, 6 mức nhiệt, tiệt trùng UV-C và lọc RO 5 cấp, hòa hợp với mọi căn bếp sáng màu.",
+   "expertComment": "Màu trắng giúp không gian bếp sáng và rộng hơn — phù hợp căn hộ hiện đại tông sáng.",
+   "hashtags": [
+    "#4ChếĐộNước",
+    "#UV-C",
+    "#TrắngTinhTế"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "warm",
+     "label": "Ấm"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "uv",
+     "label": "UV-C"
+    }
+   ],
+   "highlights": [
+    "Lọc RO 5 cấp qua 3 lõi, khe lọc 0,0001 µm",
+    "Tiệt trùng UV-C diệt 99,9% vi khuẩn phổ biến",
+    "6 mức nhiệt nóng/ấm từ 40 đến 95°C",
+    "Lấy nước định lượng hoặc liên tục",
+    "Khóa trẻ em kép",
+    "Chế độ tiết kiệm điện theo thói quen sử dụng"
+   ],
+   "tags": [
+    "nong-lanh",
+    "uv",
+    "gia-dinh",
+    "dinh-luong",
+    "de-ban"
+   ],
+   "details": [
+    {
+     "title": "Trắng tinh khôi cho căn bếp hiện đại",
+     "desc": "Bề mặt trắng phẳng, dễ lau chùi, đường nét tối giản giúp máy hòa vào mọi phong cách nội thất.",
+     "image": "assets/img/products/villaem-3-chp-7320l-w/scene.svg"
+    },
+    {
+     "title": "Điều khiển cảm ứng LED",
+     "desc": "48 tổ hợp nhiệt độ – dung tích hiển thị rõ ràng, thao tác một chạm cho mọi thành viên trong gia đình.",
+     "image": "assets/img/products/villaem-3-chp-7320l-w/detail.svg"
+    },
+    {
+     "title": "Nước sạch đến từng giọt",
+     "desc": "Hệ thống RO kết hợp UV-C ở vòi giúp hạn chế tái nhiễm khuẩn tại điểm cuối.",
+     "image": "assets/img/products/villaem-3-chp-7320l-w/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Tiệt trùng UV-C",
+     "desc": "Đèn UV-C khử khuẩn định kỳ đường dẫn nước và vòi, hạn chế vi khuẩn như E. coli, S. aureus, P. aeruginosa tái nhiễm ở điểm cuối.",
+     "image": "assets/img/tech/uv.svg",
+     "icon": "uv"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Tiết kiệm điện thông minh",
+     "desc": "Chế độ ECO kết hợp cảm biến ánh sáng tự giảm hoạt động làm nóng, làm lạnh khi phòng tối hoặc ít sử dụng.",
+     "image": "assets/img/tech/eco.svg",
+     "icon": "eco"
+    },
+    {
+     "title": "Chứng nhận quốc tế",
+     "desc": "Hệ thống lọc được chứng nhận theo tiêu chuẩn NSF/ANSI về hiệu quả lọc và an toàn vật liệu tiếp xúc nước.",
+     "image": "assets/img/tech/nsf.svg",
+     "icon": "badge"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHP-7320L"
+    },
+    {
+     "label": "Màu sắc",
+     "value": "Trắng (W)"
+    },
+    {
+     "label": "Phương thức lọc",
+     "value": "RO – 5 cấp lọc, 3 lõi"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nóng / Ấm / Thường / Lạnh"
+    },
+    {
+     "label": "Nhiệt độ nóng – ấm",
+     "value": "40, 50, 60, 70, 80, 95°C"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "Thường 6,1 L · Lạnh 2,6 L · Nóng 2,7 L (tổng 11,4 L)"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "310 × 523 × 520 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "19 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Lạnh 0,7 A · Nóng 670–800 W · Tổng 790–920 W"
+    },
+    {
+     "label": "Chứng nhận",
+     "value": "WQA, NSF"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense (Lọc thô + Than hoạt tính trước)",
+     "stage": "1–2",
+     "cycle": "6 tháng",
+     "price": 300000,
+     "desc": "Loại bỏ cặn bẩn, cát, rỉ sét, clo và VOCs."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn, vi sinh vật."
+    },
+    {
+     "name": "Plus Inno-sense (Than hoạt tính sau + Lọc tinh)",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 470000,
+     "desc": "Khử mùi, cải thiện vị nước, loại bỏ clo và VOCs."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "ais-chpi-7520l-w",
+   "slug": "ais-chpi-7520l-w",
+   "visible": true,
+   "order": 3,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/ais-chpi-7520l-w/main.svg",
+   "gallery": [
+    "assets/img/products/ais-chpi-7520l-w/main.svg",
+    "assets/img/products/ais-chpi-7520l-w/scene.svg",
+    "assets/img/products/ais-chpi-7520l-w/detail.svg",
+    "assets/img/products/ais-chpi-7520l-w/filter.svg"
+   ],
+   "ogImage": "assets/img/og/ais-chpi-7520l-w.jpg",
+   "video": "",
+   "featured": true,
+   "bestRank": 2,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước làm đá Coway AIS CHPI-7520L (W)",
+   "shortName": "AIS",
+   "model": "CHPI-7520L (W)",
+   "colorName": "Trắng",
+   "badges": [
+    "PREMIUM",
+    "HOT"
+   ],
+   "price": 39900000,
+   "rental": 1040000,
+   "hs1": 3540000,
+   "hs2": 7080000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "ais-chpi-7520l-w"
+    },
+    {
+     "name": "Xám",
+     "hex": "#7d838b",
+     "slug": "ais-chpi-7520l-g"
+    }
+   ],
+   "summary": "Máy lọc nước làm đá cao cấp: nóng, lạnh, thường và đá viên làm trực tiếp từ nước RO. Tiệt trùng UV kép cho khoang đá và vòi, linh kiện tiếp xúc bằng thép không gỉ.",
+   "expertComment": "Một máy thay cho cả máy lọc nước và tủ làm đá — tiết kiệm diện tích bếp, đá luôn sạch.",
+   "hashtags": [
+    "#LàmĐá",
+    "#UVKép",
+    "#MyCUP",
+    "#ThépKhôngGỉ"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "ice",
+     "label": "Đá"
+    },
+    {
+     "icon": "uv",
+     "label": "UV kép"
+    }
+   ],
+   "highlights": [
+    "Đá làm trực tiếp từ nước lọc RO, khoang đá 0,7 kg",
+    "UV kép: khoang đá 2 giờ mỗi 8 giờ, vòi 1 giờ mỗi 6 giờ",
+    "Lấy nước 250 / 500 / 1000 ml, liên tục hoặc My CUP",
+    "Làm lạnh kép riêng cho nước và đá",
+    "Khóa an toàn cho nước nóng và đá",
+    "Chứng nhận WQA theo NSF/ANSI 42, 53, 58, 401"
+   ],
+   "tags": [
+    "nong-lanh",
+    "lam-da",
+    "uv",
+    "cao-cap",
+    "de-ban"
+   ],
+   "details": [
+    {
+     "title": "Đá trong, sạch từ nước RO",
+     "desc": "Nước sau lọc RO được làm đá trực tiếp, khoang chứa 0,7 kg luôn sẵn sàng cho ly nước mát giữa mùa hè.",
+     "image": "assets/img/products/ais-chpi-7520l-w/scene.svg"
+    },
+    {
+     "title": "UV kép bảo vệ từng viên đá",
+     "desc": "Khoang đá được chiếu UV 2 giờ mỗi 8 giờ, vòi nước 1 giờ mỗi 6 giờ — hạn chế vi khuẩn tại những vị trí dễ tái nhiễm.",
+     "image": "assets/img/products/ais-chpi-7520l-w/detail.svg"
+    },
+    {
+     "title": "Lọc 6 bước qua 3 lõi",
+     "desc": "Plus Neo-sense, RO và Plus Inno-sense tạo nên nguồn nước tinh khiết cho cả nước uống và đá viên.",
+     "image": "assets/img/products/ais-chpi-7520l-w/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Đá sạch từ nước RO",
+     "desc": "Đá được làm trực tiếp từ nước đã lọc RO, khoang đá và vòi được tiệt trùng UV định kỳ, cho viên đá trong và sạch.",
+     "image": "assets/img/tech/ice.svg",
+     "icon": "ice"
+    },
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Tiệt trùng UV-C",
+     "desc": "Đèn UV-C khử khuẩn định kỳ đường dẫn nước và vòi, hạn chế vi khuẩn như E. coli, S. aureus, P. aeruginosa tái nhiễm ở điểm cuối.",
+     "image": "assets/img/tech/uv.svg",
+     "icon": "uv"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Tiết kiệm điện thông minh",
+     "desc": "Chế độ ECO kết hợp cảm biến ánh sáng tự giảm hoạt động làm nóng, làm lạnh khi phòng tối hoặc ít sử dụng.",
+     "image": "assets/img/tech/eco.svg",
+     "icon": "eco"
+    },
+    {
+     "title": "Chứng nhận quốc tế",
+     "desc": "Hệ thống lọc được chứng nhận theo tiêu chuẩn NSF/ANSI về hiệu quả lọc và an toàn vật liệu tiếp xúc nước.",
+     "image": "assets/img/tech/nsf.svg",
+     "icon": "badge"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHPI-7520L"
+    },
+    {
+     "label": "Màu sắc",
+     "value": "Trắng (W) / Xám (G)"
+    },
+    {
+     "label": "Chế độ",
+     "value": "Nóng / Lạnh / Thường / Đá"
+    },
+    {
+     "label": "Lọc",
+     "value": "RO – 6 bước, 3 lõi"
+    },
+    {
+     "label": "Dung tích",
+     "value": "Thường 1,8 L · Lạnh 1,8 L · Nóng 1,5 L (tổng 5,1 L) · Đá 0,7 kg"
+    },
+    {
+     "label": "Kích thước (R×S×C)",
+     "value": "270 × 546 × 515 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "23,9 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220–240 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Lạnh 0,5 A · Nóng 260–310 W · Làm đá 150–180 W"
+    },
+    {
+     "label": "Áp lực nước vào",
+     "value": "138–827 kPa (dưới 20 PSI cần bơm tăng áp PU-500)"
+    },
+    {
+     "label": "Nhiệt độ vận hành",
+     "value": "5–35°C"
+    },
+    {
+     "label": "Chứng nhận",
+     "value": "WQA – NSF/ANSI 42, 53, 58, 401"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense",
+     "stage": "1–2",
+     "cycle": "4 tháng",
+     "price": 300000,
+     "desc": "Lọc cặn và than hoạt tính trước."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3–4",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Màng thẩm thấu ngược 0,0001 µm."
+    },
+    {
+     "name": "Plus Inno-sense",
+     "stage": "5–6",
+     "cycle": "18 tháng",
+     "price": 470000,
+     "desc": "Khử mùi, cải thiện vị nước."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "ais-chpi-7520l-g",
+   "slug": "ais-chpi-7520l-g",
+   "visible": true,
+   "order": 4,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/ais-chpi-7520l-g/main.svg",
+   "gallery": [
+    "assets/img/products/ais-chpi-7520l-g/main.svg",
+    "assets/img/products/ais-chpi-7520l-g/scene.svg",
+    "assets/img/products/ais-chpi-7520l-g/detail.svg",
+    "assets/img/products/ais-chpi-7520l-g/filter.svg"
+   ],
+   "ogImage": "assets/img/og/ais-chpi-7520l-g.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 0,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước làm đá Coway AIS CHPI-7520L (G)",
+   "shortName": "AIS",
+   "model": "CHPI-7520L (G)",
+   "colorName": "Xám",
+   "badges": [
+    "PREMIUM"
+   ],
+   "price": 39900000,
+   "rental": 1040000,
+   "hs1": 3540000,
+   "hs2": 7080000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "ais-chpi-7520l-w"
+    },
+    {
+     "name": "Xám",
+     "hex": "#7d838b",
+     "slug": "ais-chpi-7520l-g"
+    }
+   ],
+   "summary": "Phiên bản Xám sang trọng của AIS: làm đá từ nước RO, nóng – lạnh – thường, UV kép và làm lạnh kép, nổi bật trong không gian bếp tông trầm.",
+   "expertComment": "Tông xám ánh kim hợp bếp gỗ tối, đá hoa cương — điểm nhấn sang trọng cho phòng ăn.",
+   "hashtags": [
+    "#LàmĐá",
+    "#UVKép",
+    "#XámSangTrọng"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "ice",
+     "label": "Đá"
+    },
+    {
+     "icon": "uv",
+     "label": "UV kép"
+    }
+   ],
+   "highlights": [
+    "Đá làm từ nước RO, khoang đá 0,7 kg",
+    "UV kép cho khoang đá và vòi",
+    "Làm lạnh kép riêng cho nước và đá",
+    "Màn hình cảm ứng, chế độ ECO, cảm biến ánh sáng",
+    "Khóa an toàn nước nóng và đá (giữ 3 giây)",
+    "Linh kiện tiếp xúc bằng thép không gỉ"
+   ],
+   "tags": [
+    "nong-lanh",
+    "lam-da",
+    "uv",
+    "cao-cap",
+    "de-ban"
+   ],
+   "details": [
+    {
+     "title": "Sang trọng trong từng đường nét",
+     "desc": "Tông xám trầm kết hợp mặt cảm ứng phẳng tạo vẻ cao cấp, dễ phối với nội thất tối màu.",
+     "image": "assets/img/products/ais-chpi-7520l-g/scene.svg"
+    },
+    {
+     "title": "Một chạm cho mọi nhu cầu",
+     "desc": "Nóng, lạnh, thường hay đá — chọn dung tích 250/500/1000 ml hoặc lưu thói quen với My CUP.",
+     "image": "assets/img/products/ais-chpi-7520l-g/detail.svg"
+    },
+    {
+     "title": "Lọc 6 bước, đá sạch an tâm",
+     "desc": "Toàn bộ nước và đá đều đi qua màng RO 0,0001 µm.",
+     "image": "assets/img/products/ais-chpi-7520l-g/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Đá sạch từ nước RO",
+     "desc": "Đá được làm trực tiếp từ nước đã lọc RO, khoang đá và vòi được tiệt trùng UV định kỳ, cho viên đá trong và sạch.",
+     "image": "assets/img/tech/ice.svg",
+     "icon": "ice"
+    },
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Tiệt trùng UV-C",
+     "desc": "Đèn UV-C khử khuẩn định kỳ đường dẫn nước và vòi, hạn chế vi khuẩn như E. coli, S. aureus, P. aeruginosa tái nhiễm ở điểm cuối.",
+     "image": "assets/img/tech/uv.svg",
+     "icon": "uv"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Tiết kiệm điện thông minh",
+     "desc": "Chế độ ECO kết hợp cảm biến ánh sáng tự giảm hoạt động làm nóng, làm lạnh khi phòng tối hoặc ít sử dụng.",
+     "image": "assets/img/tech/eco.svg",
+     "icon": "eco"
+    },
+    {
+     "title": "Chứng nhận quốc tế",
+     "desc": "Hệ thống lọc được chứng nhận theo tiêu chuẩn NSF/ANSI về hiệu quả lọc và an toàn vật liệu tiếp xúc nước.",
+     "image": "assets/img/tech/nsf.svg",
+     "icon": "badge"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHPI-7520L"
+    },
+    {
+     "label": "Màu sắc",
+     "value": "Xám (G)"
+    },
+    {
+     "label": "Chế độ",
+     "value": "Nóng / Lạnh / Thường / Đá"
+    },
+    {
+     "label": "Lọc",
+     "value": "RO – 6 bước, 3 lõi"
+    },
+    {
+     "label": "Dung tích",
+     "value": "Thường 1,8 L · Lạnh 1,8 L · Nóng 1,5 L (tổng 5,1 L) · Đá 0,7 kg"
+    },
+    {
+     "label": "Kích thước (R×S×C)",
+     "value": "270 × 546 × 515 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "23,9 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220–240 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Lạnh 0,5 A · Nóng 260–310 W · Làm đá 150–180 W"
+    },
+    {
+     "label": "Chứng nhận",
+     "value": "WQA – NSF/ANSI 42, 53, 58, 401"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense",
+     "stage": "1–2",
+     "cycle": "4 tháng",
+     "price": 300000,
+     "desc": "Lọc cặn và than hoạt tính trước."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3–4",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Màng thẩm thấu ngược 0,0001 µm."
+    },
+    {
+     "name": "Plus Inno-sense",
+     "stage": "5–6",
+     "cycle": "18 tháng",
+     "price": 470000,
+     "desc": "Khử mùi, cải thiện vị nước."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "ombak-chp-7310r",
+   "slug": "ombak-chp-7310r",
+   "visible": true,
+   "order": 5,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/ombak-chp-7310r/main.svg",
+   "gallery": [
+    "assets/img/products/ombak-chp-7310r/main.svg",
+    "assets/img/products/ombak-chp-7310r/scene.svg",
+    "assets/img/products/ombak-chp-7310r/detail.svg",
+    "assets/img/products/ombak-chp-7310r/filter.svg"
+   ],
+   "ogImage": "assets/img/og/ombak-chp-7310r.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 3,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway OMBAK CHP-7310R",
+   "shortName": "OMBAK",
+   "model": "CHP-7310R",
+   "colorName": "Trắng – Đen",
+   "badges": [
+    "HOT"
+   ],
+   "price": 31800000,
+   "rental": 860000,
+   "hs1": 3540000,
+   "hs2": 7080000,
+   "colors": [
+    {
+     "name": "Trắng – Đen",
+     "hex": "#e9eaec",
+     "slug": "ombak-chp-7310r"
+    }
+   ],
+   "summary": "Máy lọc nước để bàn với bình nóng 3,4 lít lớn nhất dòng để bàn của Coway, lọc 6 cấp có UV, màn hình cảm ứng và 50 tổ hợp nhiệt độ – dung tích.",
+   "expertComment": "Dành cho gia đình đông người hay nấu nướng: bình nóng lớn, có cổng lấy nước nấu ăn riêng.",
+   "hashtags": [
+    "#BìnhNóng3,4L",
+    "#UV",
+    "#50TổHợp",
+    "#KhoángMagie"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "uv",
+     "label": "UV"
+    },
+    {
+     "icon": "touch",
+     "label": "Cảm ứng"
+    }
+   ],
+   "highlights": [
+    "Bình nóng 3,4 L – lớn nhất dòng để bàn Coway",
+    "Lọc 6 cấp kèm tiệt trùng UV",
+    "Lấy nước 250 / 500 / 1000 ml hoặc liên tục",
+    "Chế độ yên tĩnh, ECO và cảm biến ánh sáng",
+    "Tùy chọn lõi khoáng bổ sung Magie",
+    "Cổng xả ngoài hoạt động cả khi mất điện"
+   ],
+   "tags": [
+    "nong-lanh",
+    "uv",
+    "gia-dinh-lon",
+    "dinh-luong",
+    "de-ban"
+   ],
+   "details": [
+    {
+     "title": "Bình nóng lớn cho bữa cơm gia đình",
+     "desc": "3,4 lít nước nóng sẵn sàng cho pha trà, nấu ăn hay tráng chén — không phải chờ đợi.",
+     "image": "assets/img/products/ombak-chp-7310r/scene.svg"
+    },
+    {
+     "title": "Cảm ứng trực quan, 50 tổ hợp",
+     "desc": "Chọn nhiệt độ và dung tích trên màn hình cảm ứng, chế độ yên tĩnh cho ban đêm.",
+     "image": "assets/img/products/ombak-chp-7310r/detail.svg"
+    },
+    {
+     "title": "Lọc 6 cấp + khoáng chất tùy chọn",
+     "desc": "Hệ lọc RO kèm UV, có thể lắp thêm lõi khoáng Magie theo yêu cầu.",
+     "image": "assets/img/products/ombak-chp-7310r/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Tiệt trùng UV-C",
+     "desc": "Đèn UV-C khử khuẩn định kỳ đường dẫn nước và vòi, hạn chế vi khuẩn như E. coli, S. aureus, P. aeruginosa tái nhiễm ở điểm cuối.",
+     "image": "assets/img/tech/uv.svg",
+     "icon": "uv"
+    },
+    {
+     "title": "Lõi kháng khuẩn trong bình",
+     "desc": "Lõi kháng khuẩn đặt trong bình chứa giúp kiểm soát sự phát triển của vi sinh vật, giữ nước sạch lâu hơn sau khi lọc.",
+     "image": "assets/img/tech/antibac.svg",
+     "icon": "shield"
+    },
+    {
+     "title": "Tiết kiệm điện thông minh",
+     "desc": "Chế độ ECO kết hợp cảm biến ánh sáng tự giảm hoạt động làm nóng, làm lạnh khi phòng tối hoặc ít sử dụng.",
+     "image": "assets/img/tech/eco.svg",
+     "icon": "eco"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHP-7310R"
+    },
+    {
+     "label": "Màu sắc",
+     "value": "Trắng – Đen"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nóng / Lạnh / Thường"
+    },
+    {
+     "label": "Lọc",
+     "value": "6 cấp, RO + UV"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "Thường 7,8 L · Lạnh 2,3 L · Nóng 3,4 L (tổng 13,5 L)"
+    },
+    {
+     "label": "Công suất lọc",
+     "value": "3,2 L/giờ"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "340 × 518 × 523 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "21,9 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Nóng 672 W · Lạnh 0,6 A · Tổng 765 W"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense (Lọc thô + Than hoạt tính trước)",
+     "stage": "1–2",
+     "cycle": "6 tháng",
+     "price": 300000,
+     "desc": "Loại bỏ cặn bẩn, cát, rỉ sét, clo và VOCs."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn, vi sinh vật."
+    },
+    {
+     "name": "Plus Inno-sense (Than hoạt tính sau + Lọc tinh)",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 470000,
+     "desc": "Khử mùi, cải thiện vị nước, loại bỏ clo và VOCs."
+    },
+    {
+     "name": "Lõi kháng khuẩn",
+     "stage": "5",
+     "cycle": "12 tháng",
+     "price": 200000,
+     "desc": "Kiểm soát vi sinh vật trong bình chứa."
+    },
+    {
+     "name": "Lõi khoáng (Magie oxit) – tùy chọn",
+     "stage": "+",
+     "cycle": "6 tháng",
+     "price": 900000,
+     "desc": "Bổ sung khoáng Magie, lắp theo yêu cầu."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "core-chp-671r",
+   "slug": "core-chp-671r",
+   "visible": true,
+   "order": 6,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/core-chp-671r/main.svg",
+   "gallery": [
+    "assets/img/products/core-chp-671r/main.svg",
+    "assets/img/products/core-chp-671r/scene.svg",
+    "assets/img/products/core-chp-671r/detail.svg",
+    "assets/img/products/core-chp-671r/filter.svg"
+   ],
+   "ogImage": "assets/img/og/core-chp-671r.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 4,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway CORE CHP-671R",
+   "shortName": "CORE",
+   "model": "CHP-671R",
+   "colorName": "Trắng",
+   "badges": [
+    "BIG"
+   ],
+   "price": 32400000,
+   "rental": 910000,
+   "hs1": 4380000,
+   "hs2": 8760000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "core-chp-671r"
+    }
+   ],
+   "summary": "Máy lọc nước đứng dung tích lớn 21,1 lít, công suất lọc 11,7 L/giờ, chứng nhận NSF/ANSI 42, 53, 58, 372, 401 — lý tưởng cho văn phòng, cửa hàng và gia đình đông người.",
+   "expertComment": "Văn phòng 15–30 người là đất diễn của CORE: bình lớn, lọc nhanh, bền bỉ cả ngày.",
+   "hashtags": [
+    "#21Lít",
+    "#VănPhòng",
+    "#NSF_ANSI",
+    "#MáyĐứng"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "drop",
+     "label": "21 L"
+    },
+    {
+     "icon": "badge",
+     "label": "NSF"
+    }
+   ],
+   "highlights": [
+    "Tổng dung tích 21,1 L, lọc 11,7 L/giờ",
+    "Lọc RO 5 bước với 5 lõi chuyên biệt",
+    "Màn hình LED hiển thị nhiệt độ và mực nước",
+    "Khay nước thải tháo rời, vòi tháo lắp vệ sinh",
+    "Khóa an toàn nước nóng",
+    "Chứng nhận NSF/ANSI 42, 53, 58, 372, 401"
+   ],
+   "tags": [
+    "nong-lanh",
+    "van-phong",
+    "dung-tich-lon",
+    "may-dung"
+   ],
+   "details": [
+    {
+     "title": "Sức chứa cho cả tập thể",
+     "desc": "11,5 L nước thường, 6 L nước lạnh và 3,6 L nước nóng luôn sẵn sàng cho giờ cao điểm.",
+     "image": "assets/img/products/core-chp-671r/scene.svg"
+    },
+    {
+     "title": "Thông tin rõ ràng trên LED",
+     "desc": "Hiển thị nhiệt độ và mực nước, xoay núm chọn lạnh/thường, chạm một lần để bật tắt.",
+     "image": "assets/img/products/core-chp-671r/detail.svg"
+    },
+    {
+     "title": "5 lõi lọc chuyên biệt",
+     "desc": "Plus-sediment, Pre-carbon, RO, Plus Inno-sense và lõi kháng khuẩn trong bình.",
+     "image": "assets/img/products/core-chp-671r/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Lõi kháng khuẩn trong bình",
+     "desc": "Lõi kháng khuẩn đặt trong bình chứa giúp kiểm soát sự phát triển của vi sinh vật, giữ nước sạch lâu hơn sau khi lọc.",
+     "image": "assets/img/tech/antibac.svg",
+     "icon": "shield"
+    },
+    {
+     "title": "Chứng nhận quốc tế",
+     "desc": "Hệ thống lọc được chứng nhận theo tiêu chuẩn NSF/ANSI về hiệu quả lọc và an toàn vật liệu tiếp xúc nước.",
+     "image": "assets/img/tech/nsf.svg",
+     "icon": "badge"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHP-671R"
+    },
+    {
+     "label": "Kiểu máy",
+     "value": "Máy đứng"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nóng / Lạnh / Thường"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "Thường 11,5 L · Lạnh 6,0 L · Nóng 3,6 L (tổng 21,1 L)"
+    },
+    {
+     "label": "Công suất lọc",
+     "value": "11,7 L/giờ"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "370 × 1257 × 490 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "34,8 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Nóng 550 W · Lạnh 1,0 A · Tổng 720 W"
+    },
+    {
+     "label": "Chứng nhận",
+     "value": "NSF/ANSI 42, 53, 58, 372, 401"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus-sediment (lọc cặn PP)",
+     "stage": "1",
+     "cycle": "6 tháng",
+     "price": 350000,
+     "desc": "Giữ lại cặn bẩn, cát, rỉ sét."
+    },
+    {
+     "name": "Pre-carbon",
+     "stage": "2",
+     "cycle": "12 tháng",
+     "price": 350000,
+     "desc": "Than hoạt tính khử clo và VOCs."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1800000,
+     "desc": "Loại bỏ kim loại nặng, vi khuẩn, hóa chất."
+    },
+    {
+     "name": "Plus Inno-sense",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 570000,
+     "desc": "Khử mùi, vị, clo, VOCs."
+    },
+    {
+     "name": "Lõi kháng khuẩn",
+     "stage": "5",
+     "cycle": "12 tháng",
+     "price": 200000,
+     "desc": "Kiểm soát vi sinh vật trong bình."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "harry-chp-590r",
+   "slug": "harry-chp-590r",
+   "visible": true,
+   "order": 7,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/harry-chp-590r/main.svg",
+   "gallery": [
+    "assets/img/products/harry-chp-590r/main.svg",
+    "assets/img/products/harry-chp-590r/scene.svg",
+    "assets/img/products/harry-chp-590r/detail.svg",
+    "assets/img/products/harry-chp-590r/filter.svg"
+   ],
+   "ogImage": "assets/img/og/harry-chp-590r.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 5,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway HARRY CHP-590R",
+   "shortName": "HARRY",
+   "model": "CHP-590R",
+   "colorName": "Trắng – Đen",
+   "badges": [
+    "BEST"
+   ],
+   "price": 28300000,
+   "rental": 780000,
+   "hs1": 3240000,
+   "hs2": 6480000,
+   "colors": [
+    {
+     "name": "Trắng – Đen",
+     "hex": "#dfe1e4",
+     "slug": "harry-chp-590r"
+    }
+   ],
+   "summary": "Máy lọc nước đứng nóng – lạnh – thường với tổng dung tích 12 lít, công suất lọc 10,7 L/giờ, thân máy chỉ rộng 26 cm, chứng nhận NSF/ANSI.",
+   "expertComment": "Máy đứng nhưng chỉ rộng 26 cm — vừa khít góc bếp, sảnh nhỏ hay phòng làm việc.",
+   "hashtags": [
+    "#MáyĐứng",
+    "#Rộng26cm",
+    "#NSF_ANSI"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "led",
+     "label": "LED"
+    },
+    {
+     "icon": "lock",
+     "label": "Khóa"
+    }
+   ],
+   "highlights": [
+    "Nóng 3 L · Lạnh 3 L · Thường 6 L",
+    "Công suất lọc 10,7 L/giờ",
+    "Màn hình LED hiển thị nhiệt độ và chế độ",
+    "Cửa lấy nước phía trước cho bình lớn",
+    "Khóa an toàn nước nóng",
+    "Chứng nhận NSF/ANSI 42, 53, 58, 372, 401"
+   ],
+   "tags": [
+    "nong-lanh",
+    "may-dung",
+    "van-phong",
+    "gia-dinh-lon"
+   ],
+   "details": [
+    {
+     "title": "Thanh mảnh, đứng vững",
+     "desc": "Thiết kế đứng rộng 26 cm tiết kiệm mặt bàn bếp, phù hợp đặt cạnh tủ lạnh hoặc góc phòng khách.",
+     "image": "assets/img/products/harry-chp-590r/scene.svg"
+    },
+    {
+     "title": "LED hiển thị rõ ràng",
+     "desc": "Xoay núm chọn chế độ, gạt cần để lấy nước liên tục, khóa nước nóng an toàn cho trẻ.",
+     "image": "assets/img/products/harry-chp-590r/detail.svg"
+    },
+    {
+     "title": "RO 5 bước, 4 lõi",
+     "desc": "Plus Neo-sense, RO, Plus Inno-sense và lõi kháng khuẩn cho nước sạch, vị ngọt tự nhiên.",
+     "image": "assets/img/products/harry-chp-590r/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Lõi kháng khuẩn trong bình",
+     "desc": "Lõi kháng khuẩn đặt trong bình chứa giúp kiểm soát sự phát triển của vi sinh vật, giữ nước sạch lâu hơn sau khi lọc.",
+     "image": "assets/img/tech/antibac.svg",
+     "icon": "shield"
+    },
+    {
+     "title": "Chứng nhận quốc tế",
+     "desc": "Hệ thống lọc được chứng nhận theo tiêu chuẩn NSF/ANSI về hiệu quả lọc và an toàn vật liệu tiếp xúc nước.",
+     "image": "assets/img/tech/nsf.svg",
+     "icon": "badge"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHP-590R"
+    },
+    {
+     "label": "Màu sắc",
+     "value": "Trắng và Đen"
+    },
+    {
+     "label": "Kiểu máy",
+     "value": "Máy đứng"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nóng / Lạnh / Thường"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "Thường 6,0 L · Lạnh 3,0 L · Nóng 3,0 L (tổng 12 L)"
+    },
+    {
+     "label": "Công suất lọc",
+     "value": "10,7 L/giờ"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "260 × 1150 × 448 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "29 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Nóng 500 W · Lạnh 0,7 A · Tổng 630 W"
+    },
+    {
+     "label": "Chứng nhận",
+     "value": "NSF/ANSI 42, 53, 58, 372, 401"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense",
+     "stage": "1–2",
+     "cycle": "6 tháng",
+     "price": 350000,
+     "desc": "Loại bỏ hạt cặn, cát, rêu, rỉ sét, clo và VOCs."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1800000,
+     "desc": "Loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn, vi sinh vật."
+    },
+    {
+     "name": "Plus Inno-sense",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 570000,
+     "desc": "Khử mùi, VOCs, clo và cải thiện vị nước."
+    },
+    {
+     "name": "Lõi kháng khuẩn",
+     "stage": "5",
+     "cycle": "12 tháng",
+     "price": 200000,
+     "desc": "Hạn chế vi sinh vật phát triển trong bình chứa."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "villaem-2-chp-18ar",
+   "slug": "villaem-2-chp-18ar",
+   "visible": true,
+   "order": 8,
+   "category": "may-loc-nuoc",
+   "stock": "out",
+   "thumb": "assets/img/products/villaem-2-chp-18ar/main.svg",
+   "gallery": [
+    "assets/img/products/villaem-2-chp-18ar/main.svg",
+    "assets/img/products/villaem-2-chp-18ar/scene.svg",
+    "assets/img/products/villaem-2-chp-18ar/detail.svg",
+    "assets/img/products/villaem-2-chp-18ar/filter.svg"
+   ],
+   "ogImage": "assets/img/og/villaem-2-chp-18ar.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 0,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway VILLAEM 2 CHP-18AR",
+   "shortName": "VILLAEM 2",
+   "model": "CHP-18AR",
+   "colorName": "Trắng – Bạc",
+   "badges": [],
+   "price": 26800000,
+   "rental": 740000,
+   "hs1": 2880000,
+   "hs2": 5760000,
+   "colors": [
+    {
+     "name": "Trắng – Bạc",
+     "hex": "#e6e8eb",
+     "slug": "villaem-2-chp-18ar"
+    }
+   ],
+   "summary": "Máy lọc nước để bàn 4 chế độ Nóng – Ấm – Thường – Lạnh, tổng dung tích 11,3 lít, công suất lọc 7,9 L/giờ, màn hình LED hiển thị nhiệt độ và đèn ngủ cảm biến.",
+   "expertComment": "Mẫu máy kinh điển 4 chế độ nước, nổi tiếng bền bỉ và dễ dùng.",
+   "hashtags": [
+    "#4ChếĐộ",
+    "#11,3Lít",
+    "#ĐènNgủ"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "warm",
+     "label": "Ấm"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "moon",
+     "label": "Đèn ngủ"
+    }
+   ],
+   "highlights": [
+    "4 chế độ: Nóng / Ấm / Thường / Lạnh",
+    "Tổng dung tích 11,3 L, lọc 7,9 L/giờ",
+    "Màn hình LED hiển thị nhiệt độ nước",
+    "Đèn ngủ dẫn đường với cảm biến ánh sáng",
+    "Chế độ ECO ban đêm giảm hoạt động máy nén và bộ gia nhiệt",
+    "Khóa trẻ em, vòi tháo rời"
+   ],
+   "tags": [
+    "nong-lanh",
+    "gia-dinh",
+    "de-ban"
+   ],
+   "details": [
+    {
+     "title": "Đủ mọi nhiệt độ cho cả nhà",
+     "desc": "Nóng pha trà, ấm pha sữa cho bé, thường để nấu ăn và lạnh giải khát — chỉ với một núm xoay.",
+     "image": "assets/img/products/villaem-2-chp-18ar/scene.svg"
+    },
+    {
+     "title": "Đèn ngủ thông minh",
+     "desc": "Cảm biến ánh sáng bật đèn dẫn đường khi trời tối, lấy nước ban đêm dễ dàng.",
+     "image": "assets/img/products/villaem-2-chp-18ar/detail.svg"
+    },
+    {
+     "title": "RO 5 bước với lõi 11 inch",
+     "desc": "Lõi kích thước lớn cho công suất lọc 7,9 L/giờ.",
+     "image": "assets/img/products/villaem-2-chp-18ar/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Lõi kháng khuẩn trong bình",
+     "desc": "Lõi kháng khuẩn đặt trong bình chứa giúp kiểm soát sự phát triển của vi sinh vật, giữ nước sạch lâu hơn sau khi lọc.",
+     "image": "assets/img/tech/antibac.svg",
+     "icon": "shield"
+    },
+    {
+     "title": "Tiết kiệm điện thông minh",
+     "desc": "Chế độ ECO kết hợp cảm biến ánh sáng tự giảm hoạt động làm nóng, làm lạnh khi phòng tối hoặc ít sử dụng.",
+     "image": "assets/img/tech/eco.svg",
+     "icon": "eco"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHP-18AR"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nóng / Ấm / Thường / Lạnh"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "Thường 6,4 L · Lạnh 3,7 L · Nóng 1,2 L (tổng 11,3 L)"
+    },
+    {
+     "label": "Công suất lọc",
+     "value": "7,9 L/giờ"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "340 × 518 × 523 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "20,2 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Nóng 320 W · Lạnh 0,7 A · Tổng 474 W"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense 11\"",
+     "stage": "1–2",
+     "cycle": "6 tháng",
+     "price": 550000,
+     "desc": "Loại bỏ cặn, cát, rỉ sét, rêu, clo và VOCs."
+    },
+    {
+     "name": "Màng RO 11\"",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn, vi sinh vật."
+    },
+    {
+     "name": "Plus Inno-sense 11\"",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 600000,
+     "desc": "Khử mùi, loại bỏ clo, VOCs, cải thiện vị nước."
+    },
+    {
+     "name": "Lõi kháng khuẩn",
+     "stage": "5",
+     "cycle": "12 tháng",
+     "price": 200000,
+     "desc": "Hạn chế vi sinh vật phát triển trong bình chứa."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "neo-plus-chp-264l",
+   "slug": "neo-plus-chp-264l",
+   "visible": true,
+   "order": 9,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/neo-plus-chp-264l/main.svg",
+   "gallery": [
+    "assets/img/products/neo-plus-chp-264l/main.svg",
+    "assets/img/products/neo-plus-chp-264l/scene.svg",
+    "assets/img/products/neo-plus-chp-264l/detail.svg",
+    "assets/img/products/neo-plus-chp-264l/filter.svg"
+   ],
+   "ogImage": "assets/img/og/neo-plus-chp-264l.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 0,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway NEO PLUS CHP-264L",
+   "shortName": "NEO PLUS",
+   "model": "CHP-264L",
+   "colorName": "Trắng",
+   "badges": [
+    "BEST"
+   ],
+   "price": 21800000,
+   "rental": 650000,
+   "hs1": 2880000,
+   "hs2": 5760000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "neo-plus-chp-264l"
+    }
+   ],
+   "summary": "Máy lọc nước nóng – lạnh – thường thiết kế thon gọn, sản xuất tại Hàn Quốc, chứng nhận NSF/ANSI 42, 53, 58, 401, có chế độ ECO và cảm biến ánh sáng.",
+   "expertComment": "Nóng lạnh đầy đủ trong thân máy chỉ rộng 26 cm — lựa chọn tối ưu chi phí cho căn hộ.",
+   "hashtags": [
+    "#NóngLạnh",
+    "#NhỏGọn",
+    "#MadeInKorea",
+    "#NSF_ANSI"
+   ],
+   "icons": [
+    {
+     "icon": "hot",
+     "label": "Nóng"
+    },
+    {
+     "icon": "cold",
+     "label": "Lạnh"
+    },
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "eco",
+     "label": "ECO"
+    },
+    {
+     "icon": "badge",
+     "label": "NSF"
+    }
+   ],
+   "highlights": [
+    "Lọc RO 5 bước qua 4 lõi",
+    "Chứng nhận NSF/ANSI 42, 53, 58, 401",
+    "Công tắc bật/tắt nóng – lạnh và chế độ ECO",
+    "Cảm biến ánh sáng giảm điện năng khi phòng tối",
+    "Khóa trẻ em nước nóng, đèn báo thiếu nước",
+    "Khay đỡ điều chỉnh theo cỡ bình, ly"
+   ],
+   "tags": [
+    "nong-lanh",
+    "nho-gon",
+    "gia-tot",
+    "de-ban"
+   ],
+   "details": [
+    {
+     "title": "Thon gọn cho căn hộ",
+     "desc": "Rộng 26 cm, cao 50 cm — dễ dàng đặt trên mặt bếp, bàn trà hay góc làm việc.",
+     "image": "assets/img/products/neo-plus-chp-264l/scene.svg"
+    },
+    {
+     "title": "Tiết kiệm điện chủ động",
+     "desc": "Bật/tắt riêng nóng, lạnh; chế độ ECO và cảm biến ánh sáng giảm điện năng ban đêm.",
+     "image": "assets/img/products/neo-plus-chp-264l/detail.svg"
+    },
+    {
+     "title": "4 lõi – 5 bước lọc",
+     "desc": "Plus Neo-sense, RO, Plus Inno-sense và lõi kháng khuẩn trong bình chứa.",
+     "image": "assets/img/products/neo-plus-chp-264l/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Lõi kháng khuẩn trong bình",
+     "desc": "Lõi kháng khuẩn đặt trong bình chứa giúp kiểm soát sự phát triển của vi sinh vật, giữ nước sạch lâu hơn sau khi lọc.",
+     "image": "assets/img/tech/antibac.svg",
+     "icon": "shield"
+    },
+    {
+     "title": "Chứng nhận quốc tế",
+     "desc": "Hệ thống lọc được chứng nhận theo tiêu chuẩn NSF/ANSI về hiệu quả lọc và an toàn vật liệu tiếp xúc nước.",
+     "image": "assets/img/tech/nsf.svg",
+     "icon": "badge"
+    },
+    {
+     "title": "Tiết kiệm điện thông minh",
+     "desc": "Chế độ ECO kết hợp cảm biến ánh sáng tự giảm hoạt động làm nóng, làm lạnh khi phòng tối hoặc ít sử dụng.",
+     "image": "assets/img/tech/eco.svg",
+     "icon": "eco"
+    },
+    {
+     "title": "Khóa an toàn trẻ em",
+     "desc": "Khóa nước nóng chống bỏng giúp gia đình có trẻ nhỏ yên tâm sử dụng mỗi ngày.",
+     "image": "assets/img/tech/lock.svg",
+     "icon": "lock"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "CHP-264L"
+    },
+    {
+     "label": "Xuất xứ",
+     "value": "Hàn Quốc"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nóng / Lạnh / Thường"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "Thường 2,5 L · Lạnh 2,3 L · Nóng 1,0 L (tổng 5,8 L)"
+    },
+    {
+     "label": "Công suất lọc",
+     "value": "3,2 L/giờ"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "260 × 500 × 505 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "18 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Công suất",
+     "value": "Nóng 300 W · Lạnh 0,7 A · Tổng 390 W"
+    },
+    {
+     "label": "Chứng nhận",
+     "value": "NSF/ANSI 42, 53, 58, 401"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense (Lọc thô + Than hoạt tính trước)",
+     "stage": "1–2",
+     "cycle": "6 tháng",
+     "price": 300000,
+     "desc": "Loại bỏ cặn bẩn, cát, rỉ sét, clo và VOCs."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn, vi sinh vật."
+    },
+    {
+     "name": "Plus Inno-sense (Than hoạt tính sau + Lọc tinh)",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 470000,
+     "desc": "Khử mùi, cải thiện vị nước, loại bỏ clo và VOCs."
+    },
+    {
+     "name": "Lõi kháng khuẩn",
+     "stage": "5",
+     "cycle": "12 tháng",
+     "price": 200000,
+     "desc": "Kiểm soát vi sinh vật trong bình chứa."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "cinnamon-p-6320r",
+   "slug": "cinnamon-p-6320r",
+   "visible": true,
+   "order": 10,
+   "category": "may-loc-nuoc",
+   "stock": "in",
+   "thumb": "assets/img/products/cinnamon-p-6320r/main.svg",
+   "gallery": [
+    "assets/img/products/cinnamon-p-6320r/main.svg",
+    "assets/img/products/cinnamon-p-6320r/scene.svg",
+    "assets/img/products/cinnamon-p-6320r/detail.svg",
+    "assets/img/products/cinnamon-p-6320r/filter.svg"
+   ],
+   "ogImage": "assets/img/og/cinnamon-p-6320r.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 0,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc nước Coway CINNAMON P-6320R",
+   "shortName": "CINNAMON",
+   "model": "P-6320R",
+   "colorName": "Trắng",
+   "badges": [
+    "GIÁ TỐT"
+   ],
+   "price": 13600000,
+   "rental": 460000,
+   "hs1": 2460000,
+   "hs2": 4920000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f6f2ee",
+     "slug": "cinnamon-p-6320r"
+    }
+   ],
+   "summary": "Máy lọc nước RO nhỏ gọn chỉ rộng 20 cm, lấy nước cảm ứng một chạm theo định lượng 250/500/1000 ml, bình chứa 5 lít và bơm tăng áp tích hợp.",
+   "expertComment": "Bước khởi đầu hoàn hảo để cả nhà uống nước RO mỗi ngày với chi phí dễ chịu nhất.",
+   "hashtags": [
+    "#NhỏGọn20cm",
+    "#CảmỨng1Chạm",
+    "#ĐịnhLượng"
+   ],
+   "icons": [
+    {
+     "icon": "ambient",
+     "label": "Thường"
+    },
+    {
+     "icon": "touch",
+     "label": "Cảm ứng"
+    },
+    {
+     "icon": "ro",
+     "label": "RO"
+    },
+    {
+     "icon": "drop",
+     "label": "5 L"
+    }
+   ],
+   "highlights": [
+    "Thân máy rộng 20 cm, nặng 6,5 kg",
+    "Cảm ứng một chạm: 250 / 500 / 1000 ml hoặc liên tục",
+    "Lọc RO 5 cấp — loại bỏ tới 48 chất gây hại (theo thử nghiệm tại Hàn Quốc)",
+    "Bơm tăng áp giữ hiệu suất khi áp lực nước yếu",
+    "Bình 5 L có nắp kín",
+    "Đầu vòi trong suốt tháo rời dễ vệ sinh"
+   ],
+   "tags": [
+    "thuong",
+    "nho-gon",
+    "gia-tot",
+    "it-nguoi",
+    "de-ban",
+    "dinh-luong"
+   ],
+   "details": [
+    {
+     "title": "Nhỏ gọn bất ngờ",
+     "desc": "Chỉ rộng 20 cm, máy vừa vặn mọi góc bếp — kể cả căn hộ studio.",
+     "image": "assets/img/products/cinnamon-p-6320r/scene.svg"
+    },
+    {
+     "title": "Một chạm, đúng lượng nước",
+     "desc": "Chạm nhẹ để lấy 250, 500, 1000 ml hoặc rót liên tục tối đa 5 lít.",
+     "image": "assets/img/products/cinnamon-p-6320r/detail.svg"
+    },
+    {
+     "title": "RO 5 cấp lọc",
+     "desc": "4 lõi lọc phối hợp cho nước tinh khiết, uống trực tiếp không cần đun sôi.",
+     "image": "assets/img/products/cinnamon-p-6320r/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc RO 0,0001 µm",
+     "desc": "Màng thẩm thấu ngược với khe lọc siêu nhỏ giữ lại kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, cho nguồn nước tinh khiết có thể uống trực tiếp.",
+     "image": "assets/img/tech/ro.svg",
+     "icon": "ro"
+    },
+    {
+     "title": "Lõi kháng khuẩn trong bình",
+     "desc": "Lõi kháng khuẩn đặt trong bình chứa giúp kiểm soát sự phát triển của vi sinh vật, giữ nước sạch lâu hơn sau khi lọc.",
+     "image": "assets/img/tech/antibac.svg",
+     "icon": "shield"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "P-6320R"
+    },
+    {
+     "label": "Chế độ nước",
+     "value": "Nước thường"
+    },
+    {
+     "label": "Dung tích bình",
+     "value": "5 L"
+    },
+    {
+     "label": "Công suất lọc",
+     "value": "3,2 L/giờ"
+    },
+    {
+     "label": "Lấy nước",
+     "value": "250 / 500 / 1000 ml, liên tục (tối đa 5 L)"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "200 × 405 × 400 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "6,5 kg"
+    },
+    {
+     "label": "Điện áp",
+     "value": "24 V"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Plus Neo-sense (Lọc thô + Than hoạt tính trước)",
+     "stage": "1–2",
+     "cycle": "6 tháng",
+     "price": 300000,
+     "desc": "Loại bỏ cặn bẩn, cát, rỉ sét, clo và VOCs."
+    },
+    {
+     "name": "Màng RO",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn, vi sinh vật."
+    },
+    {
+     "name": "Plus Inno-sense (Than hoạt tính sau + Lọc tinh)",
+     "stage": "4",
+     "cycle": "18 tháng",
+     "price": 470000,
+     "desc": "Khử mùi, cải thiện vị nước, loại bỏ clo và VOCs."
+    },
+    {
+     "name": "Lõi kháng khuẩn",
+     "stage": "5",
+     "cycle": "12 tháng",
+     "price": 200000,
+     "desc": "Kiểm soát vi sinh vật trong bình chứa."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Máy có cần đun sôi nước trước khi uống không?",
+     "a": "Không cần. Nước sau hệ thống lọc RO có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+    },
+    {
+     "q": "Thuê máy và mua máy khác nhau thế nào?",
+     "a": "Thuê máy trả phí theo tháng, đã bao gồm chăm sóc định kỳ của Cody. Mua máy trả một lần, có thể đăng ký thêm gói Heart Service 1 hoặc 2 năm."
+    },
+    {
+     "q": "Bao lâu cần thay lõi lọc?",
+     "a": "Mỗi lõi có chu kỳ riêng (xem bảng lõi lọc). Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi."
+    }
+   ]
+  },
+  {
+   "id": "platform-600-ap-2318d",
+   "slug": "platform-600-ap-2318d",
+   "visible": true,
+   "order": 11,
+   "category": "may-loc-khong-khi",
+   "stock": "in",
+   "thumb": "assets/img/products/platform-600-ap-2318d/main.svg",
+   "gallery": [
+    "assets/img/products/platform-600-ap-2318d/main.svg",
+    "assets/img/products/platform-600-ap-2318d/scene.svg",
+    "assets/img/products/platform-600-ap-2318d/detail.svg",
+    "assets/img/products/platform-600-ap-2318d/filter.svg"
+   ],
+   "ogImage": "assets/img/og/platform-600-ap-2318d.jpg",
+   "video": "",
+   "featured": true,
+   "bestRank": 1,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc không khí Coway PLATFORM 600 AP-2318D",
+   "shortName": "PLATFORM 600",
+   "model": "AP-2318D",
+   "colorName": "Trắng",
+   "badges": [
+    "BEST",
+    "80m²"
+   ],
+   "price": 19500000,
+   "rental": 700000,
+   "hs1": 2880000,
+   "hs2": 5760000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "platform-600-ap-2318d"
+    }
+   ],
+   "summary": "Máy lọc không khí cho không gian tới 80 m² với CADR 10,3 m³/phút, hút gió 3 hướng, cảm biến bụi hiển thị PM0.01 – PM2.5 theo thời gian thực bằng 4 màu.",
+   "expertComment": "Phòng khách liền bếp, văn phòng mở — PLATFORM 600 xử lý gọn diện tích lớn mà vẫn êm.",
+   "hashtags": [
+    "#80m²",
+    "#CADR10,3",
+    "#Hút3Hướng"
+   ],
+   "icons": [
+    {
+     "icon": "wind",
+     "label": "3 hướng"
+    },
+    {
+     "icon": "pm",
+     "label": "PM2.5"
+    },
+    {
+     "icon": "sensor",
+     "label": "Cảm biến"
+    },
+    {
+     "icon": "timer",
+     "label": "Hẹn giờ"
+    },
+    {
+     "icon": "motor",
+     "label": "DC"
+    }
+   ],
+   "highlights": [
+    "Diện tích sử dụng tới 80 m²",
+    "CADR 10,3 m³/phút",
+    "Hút gió từ trái, phải và đáy",
+    "Chỉ báo PM0.01, PM0.03, PM2.5 – 4 màu",
+    "Hẹn giờ 1 / 4 / 8 giờ, nhắc thay màng lọc",
+    "Loại bỏ tới 99,99% hạt 0,01 µm"
+   ],
+   "tags": [
+    "phong-lon",
+    "van-phong",
+    "pm25"
+   ],
+   "details": [
+    {
+     "title": "Lọc sạch không gian lớn",
+     "desc": "CADR 10,3 m³/phút làm sạch nhanh phòng khách liên thông, showroom hay văn phòng tới 80 m².",
+     "image": "assets/img/products/platform-600-ap-2318d/scene.svg"
+    },
+    {
+     "title": "Hút gió 3 hướng",
+     "desc": "Không khí được hút từ hai bên và đáy máy, lọc qua 3 bộ HEPA cùng lúc.",
+     "image": "assets/img/products/platform-600-ap-2318d/detail.svg"
+    },
+    {
+     "title": "Hệ lọc nhiều lớp",
+     "desc": "Màng thô, bụi mịn, khử mùi và HEPA giữ lại bụi siêu mịn, mùi và vi khuẩn.",
+     "image": "assets/img/products/platform-600-ap-2318d/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc HEPA",
+     "desc": "Màng HEPA giữ lại bụi siêu mịn, phấn hoa, lông thú và vi khuẩn kích thước rất nhỏ, mang lại không khí trong lành cho cả gia đình.",
+     "image": "assets/img/tech/hepa.svg",
+     "icon": "filter"
+    },
+    {
+     "title": "Cảm biến bụi & ánh sáng",
+     "desc": "Cảm biến đo nồng độ bụi theo thời gian thực, tự điều chỉnh tốc độ quạt; cảm biến ánh sáng chuyển sang chế độ ngủ khi tắt đèn.",
+     "image": "assets/img/tech/sensor.svg",
+     "icon": "sensor"
+    },
+    {
+     "title": "Luồng gió đa hướng",
+     "desc": "Thiết kế hút – thổi tối ưu giúp luân chuyển không khí khắp phòng, lọc nhanh những góc khuất.",
+     "image": "assets/img/tech/airflow.svg",
+     "icon": "wind"
+    },
+    {
+     "title": "Động cơ DC êm ái",
+     "desc": "Động cơ DC tiết kiệm điện, vận hành êm, phù hợp phòng ngủ và không gian làm việc.",
+     "image": "assets/img/tech/dc.svg",
+     "icon": "motor"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "AP-2318D"
+    },
+    {
+     "label": "Diện tích sử dụng",
+     "value": "Tới 80 m²"
+    },
+    {
+     "label": "CADR",
+     "value": "10,3 m³/phút"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "514 × 631 × 264 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "12,2 kg"
+    },
+    {
+     "label": "Công suất",
+     "value": "90 W"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 60 Hz"
+    },
+    {
+     "label": "Độ ồn tối đa",
+     "value": "50 dB"
+    },
+    {
+     "label": "Tốc độ gió",
+     "value": "Tự động, Yên tĩnh, 1, 2, 3"
+    },
+    {
+     "label": "Hẹn giờ",
+     "value": "1 / 4 / 8 giờ"
+    },
+    {
+     "label": "Xuất xứ",
+     "value": "Trung Quốc"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Màng lọc thô (2 bên + đáy)",
+     "stage": "1",
+     "cycle": "Vệ sinh 2–4 tuần",
+     "price": 0,
+     "desc": "Không cần thay, chỉ vệ sinh định kỳ."
+    },
+    {
+     "name": "Màng lọc bụi mịn ×2",
+     "stage": "2",
+     "cycle": "4 tháng",
+     "price": 600000,
+     "desc": "Giữ bụi mịn, lông thú."
+    },
+    {
+     "name": "Màng lọc khử mùi ×2",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1400000,
+     "desc": "Than hoạt tính khử mùi."
+    },
+    {
+     "name": "Màng lọc HEPA ×3",
+     "stage": "4",
+     "cycle": "12 tháng",
+     "price": 1950000,
+     "desc": "Giữ bụi siêu mịn, vi khuẩn."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Nên chọn máy theo diện tích như thế nào?",
+     "a": "Chọn máy có diện tích sử dụng bằng hoặc lớn hơn diện tích phòng. Chỉ số CADR càng cao thì tốc độ làm sạch càng nhanh."
+    },
+    {
+     "q": "Màng lọc thô có cần thay không?",
+     "a": "Màng lọc thô không cần thay, chỉ cần vệ sinh 2–4 tuần/lần. Các màng lọc khác thay theo chu kỳ trong bảng màng lọc."
+    },
+    {
+     "q": "Máy có chạy êm vào ban đêm không?",
+     "a": "Có. Cảm biến ánh sáng tự chuyển chế độ ngủ, giảm tốc độ quạt và đèn khi phòng tối."
+    }
+   ]
+  },
+  {
+   "id": "tornado-ap-1520c",
+   "slug": "tornado-ap-1520c",
+   "visible": true,
+   "order": 12,
+   "category": "may-loc-khong-khi",
+   "stock": "in",
+   "thumb": "assets/img/products/tornado-ap-1520c/main.svg",
+   "gallery": [
+    "assets/img/products/tornado-ap-1520c/main.svg",
+    "assets/img/products/tornado-ap-1520c/scene.svg",
+    "assets/img/products/tornado-ap-1520c/detail.svg",
+    "assets/img/products/tornado-ap-1520c/filter.svg"
+   ],
+   "ogImage": "assets/img/og/tornado-ap-1520c.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 2,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc không khí Coway TORNADO AP-1520C",
+   "shortName": "TORNADO",
+   "model": "AP-1520C",
+   "colorName": "Trắng",
+   "badges": [
+    "HOT"
+   ],
+   "price": 19600000,
+   "rental": 680000,
+   "hs1": 2880000,
+   "hs2": 5760000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "tornado-ap-1520c"
+    }
+   ],
+   "summary": "Máy lọc không khí 6 lớp lọc tích hợp RBD Plasma và ion âm, màn hình cảm ứng hiển thị PM2.5 và mức mùi theo thời gian thực, cho phòng tới 50 m².",
+   "expertComment": "Nhà có thú cưng hoặc hay nấu nướng: cảm biến mùi + plasma giúp xử lý mùi hiệu quả.",
+   "hashtags": [
+    "#RBDPlasma",
+    "#IonÂm",
+    "#6LớpLọc",
+    "#CảmBiếnMùi"
+   ],
+   "icons": [
+    {
+     "icon": "plasma",
+     "label": "Plasma"
+    },
+    {
+     "icon": "pm",
+     "label": "PM2.5"
+    },
+    {
+     "icon": "sensor",
+     "label": "Mùi"
+    },
+    {
+     "icon": "touch",
+     "label": "Cảm ứng"
+    },
+    {
+     "icon": "moon",
+     "label": "Ngủ"
+    }
+   ],
+   "highlights": [
+    "6 lớp lọc với RBD Plasma và ion âm",
+    "Hiển thị PM2.5 và mức mùi theo thời gian thực",
+    "Cảm biến bụi, ánh sáng và mùi",
+    "Chế độ Tự động, Yên tĩnh, ECO, Turbo + 3 tốc độ",
+    "Diện tích tới 50 m², CADR 7,1 m³/phút",
+    "Khóa trẻ em, tự ngắt khi mở nắp"
+   ],
+   "tags": [
+    "phong-vua",
+    "mui",
+    "thu-cung",
+    "pm25"
+   ],
+   "details": [
+    {
+     "title": "Không khí sạch, không còn mùi",
+     "desc": "Cảm biến mùi phát hiện mùi nấu ăn, thú cưng và tự tăng công suất lọc.",
+     "image": "assets/img/products/tornado-ap-1520c/scene.svg"
+    },
+    {
+     "title": "Thấy rõ chất lượng không khí",
+     "desc": "Màn hình cảm ứng hiển thị nồng độ PM2.5 và mức mùi, cập nhật liên tục.",
+     "image": "assets/img/products/tornado-ap-1520c/detail.svg"
+    },
+    {
+     "title": "6 lớp lọc chuyên sâu",
+     "desc": "Màng thô, bụi mịn, HEPA, RBD Plasma, xúc tác và khử mùi.",
+     "image": "assets/img/products/tornado-ap-1520c/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "RBD Plasma & ion âm",
+     "desc": "Công nghệ plasma kết hợp ion âm hỗ trợ xử lý vi khuẩn và mùi trong không khí, nâng cao hiệu quả làm sạch.",
+     "image": "assets/img/tech/plasma.svg",
+     "icon": "plasma"
+    },
+    {
+     "title": "Màng lọc HEPA",
+     "desc": "Màng HEPA giữ lại bụi siêu mịn, phấn hoa, lông thú và vi khuẩn kích thước rất nhỏ, mang lại không khí trong lành cho cả gia đình.",
+     "image": "assets/img/tech/hepa.svg",
+     "icon": "filter"
+    },
+    {
+     "title": "Cảm biến bụi & ánh sáng",
+     "desc": "Cảm biến đo nồng độ bụi theo thời gian thực, tự điều chỉnh tốc độ quạt; cảm biến ánh sáng chuyển sang chế độ ngủ khi tắt đèn.",
+     "image": "assets/img/tech/sensor.svg",
+     "icon": "sensor"
+    },
+    {
+     "title": "Động cơ DC êm ái",
+     "desc": "Động cơ DC tiết kiệm điện, vận hành êm, phù hợp phòng ngủ và không gian làm việc.",
+     "image": "assets/img/tech/dc.svg",
+     "icon": "motor"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "AP-1520C"
+    },
+    {
+     "label": "Diện tích sử dụng",
+     "value": "Tới 50 m²"
+    },
+    {
+     "label": "CADR",
+     "value": "7,1 m³/phút"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "476 × 693 × 290 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "12 kg"
+    },
+    {
+     "label": "Công suất",
+     "value": "90 W"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 60 Hz"
+    },
+    {
+     "label": "Độ ồn tối đa",
+     "value": "50 dB"
+    },
+    {
+     "label": "Cảm biến",
+     "value": "Bụi, ánh sáng, mùi"
+    },
+    {
+     "label": "Tốc độ gió",
+     "value": "Thấp, Trung bình, Cao"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Màng lọc thô",
+     "stage": "1",
+     "cycle": "Vệ sinh 2–4 tuần",
+     "price": 0,
+     "desc": "Rửa được, không cần thay."
+    },
+    {
+     "name": "Màng lọc bụi mịn",
+     "stage": "2",
+     "cycle": "4 tháng",
+     "price": 300000,
+     "desc": "Giữ bụi mịn."
+    },
+    {
+     "name": "Màng lọc HEPA",
+     "stage": "3",
+     "cycle": "12 tháng",
+     "price": 1600000,
+     "desc": "Giữ bụi siêu mịn, vi khuẩn."
+    },
+    {
+     "name": "Bộ RBD Plasma",
+     "stage": "4",
+     "cycle": "Vệ sinh 2 tháng",
+     "price": 3800000,
+     "desc": "Không cần thay, vệ sinh định kỳ."
+    },
+    {
+     "name": "Màng lọc xúc tác",
+     "stage": "5",
+     "cycle": "24 tháng",
+     "price": 1600000,
+     "desc": "Vệ sinh 6 tháng/lần."
+    },
+    {
+     "name": "Màng lọc khử mùi",
+     "stage": "6",
+     "cycle": "24 tháng",
+     "price": 900000,
+     "desc": "Khử mùi."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Nên chọn máy theo diện tích như thế nào?",
+     "a": "Chọn máy có diện tích sử dụng bằng hoặc lớn hơn diện tích phòng. Chỉ số CADR càng cao thì tốc độ làm sạch càng nhanh."
+    },
+    {
+     "q": "Màng lọc thô có cần thay không?",
+     "a": "Màng lọc thô không cần thay, chỉ cần vệ sinh 2–4 tuần/lần. Các màng lọc khác thay theo chu kỳ trong bảng màng lọc."
+    },
+    {
+     "q": "Máy có chạy êm vào ban đêm không?",
+     "a": "Có. Cảm biến ánh sáng tự chuyển chế độ ngủ, giảm tốc độ quạt và đèn khi phòng tối."
+    }
+   ]
+  },
+  {
+   "id": "storm-ap-1516d",
+   "slug": "storm-ap-1516d",
+   "visible": true,
+   "order": 13,
+   "category": "may-loc-khong-khi",
+   "stock": "in",
+   "thumb": "assets/img/products/storm-ap-1516d/main.svg",
+   "gallery": [
+    "assets/img/products/storm-ap-1516d/main.svg",
+    "assets/img/products/storm-ap-1516d/scene.svg",
+    "assets/img/products/storm-ap-1516d/detail.svg",
+    "assets/img/products/storm-ap-1516d/filter.svg"
+   ],
+   "ogImage": "assets/img/og/storm-ap-1516d.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 3,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc không khí Coway STORM AP-1516D",
+   "shortName": "STORM",
+   "model": "AP-1516D",
+   "colorName": "Trắng",
+   "badges": [
+    "BEST"
+   ],
+   "price": 16200000,
+   "rental": 600000,
+   "hs1": 2880000,
+   "hs2": 5760000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "storm-ap-1516d"
+    }
+   ],
+   "summary": "Máy lọc không khí 4 lớp lọc cho phòng tới 50 m², luồng gió đa hướng thổi xa 6 m, chế độ Sương mù (Haze), hẹn giờ 1/4/8 giờ và độ ồn tối đa chỉ 44,3 dB.",
+   "expertComment": "Êm nhất trong nhóm 50 m² (44,3 dB) — rất hợp phòng ngủ master và phòng học.",
+   "hashtags": [
+    "#Êm44dB",
+    "#GióXa6m",
+    "#ChếĐộHaze"
+   ],
+   "icons": [
+    {
+     "icon": "wind",
+     "label": "Đa hướng"
+    },
+    {
+     "icon": "sensor",
+     "label": "Cảm biến"
+    },
+    {
+     "icon": "timer",
+     "label": "Hẹn giờ"
+    },
+    {
+     "icon": "moon",
+     "label": "Ngủ"
+    },
+    {
+     "icon": "motor",
+     "label": "DC"
+    }
+   ],
+   "highlights": [
+    "4 lớp lọc, loại bỏ 99,99% bụi mịn 0,01 µm",
+    "Luồng gió đa hướng, đảo chiều, tầm xa 6 m",
+    "Chế độ Sương mù, Ngủ, Turbo, Lọc nhanh",
+    "Hẹn giờ tắt 1 / 4 / 8 giờ",
+    "Độ ồn tối đa 44,3 dB",
+    "Diện tích 49,5 m², CADR 8,2 m³/phút"
+   ],
+   "tags": [
+    "phong-vua",
+    "phong-ngu",
+    "pm25"
+   ],
+   "details": [
+    {
+     "title": "Gió vươn xa 6 mét",
+     "desc": "Luồng gió đa hướng có thể đảo chiều, đưa không khí sạch tới mọi góc phòng.",
+     "image": "assets/img/products/storm-ap-1516d/scene.svg"
+    },
+    {
+     "title": "Chế độ Sương mù cho ngày ô nhiễm",
+     "desc": "Chế độ Haze tăng cường lọc khi trời mù bụi, kết hợp cảm biến bụi tự điều chỉnh.",
+     "image": "assets/img/products/storm-ap-1516d/detail.svg"
+    },
+    {
+     "title": "4 lớp lọc toàn diện",
+     "desc": "Màng thô, bụi mịn, khử mùi than hoạt tính và HEPA.",
+     "image": "assets/img/products/storm-ap-1516d/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc HEPA",
+     "desc": "Màng HEPA giữ lại bụi siêu mịn, phấn hoa, lông thú và vi khuẩn kích thước rất nhỏ, mang lại không khí trong lành cho cả gia đình.",
+     "image": "assets/img/tech/hepa.svg",
+     "icon": "filter"
+    },
+    {
+     "title": "Luồng gió đa hướng",
+     "desc": "Thiết kế hút – thổi tối ưu giúp luân chuyển không khí khắp phòng, lọc nhanh những góc khuất.",
+     "image": "assets/img/tech/airflow.svg",
+     "icon": "wind"
+    },
+    {
+     "title": "Cảm biến bụi & ánh sáng",
+     "desc": "Cảm biến đo nồng độ bụi theo thời gian thực, tự điều chỉnh tốc độ quạt; cảm biến ánh sáng chuyển sang chế độ ngủ khi tắt đèn.",
+     "image": "assets/img/tech/sensor.svg",
+     "icon": "sensor"
+    },
+    {
+     "title": "Động cơ DC êm ái",
+     "desc": "Động cơ DC tiết kiệm điện, vận hành êm, phù hợp phòng ngủ và không gian làm việc.",
+     "image": "assets/img/tech/dc.svg",
+     "icon": "motor"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "AP-1516D"
+    },
+    {
+     "label": "Diện tích sử dụng",
+     "value": "49,5 m²"
+    },
+    {
+     "label": "CADR",
+     "value": "8,2 m³/phút"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "410 × 756 × 240 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "12 kg"
+    },
+    {
+     "label": "Công suất",
+     "value": "65 W"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 60 Hz"
+    },
+    {
+     "label": "Độ ồn tối đa",
+     "value": "44,3 dB"
+    },
+    {
+     "label": "Tốc độ gió",
+     "value": "Thấp, Trung bình, Cao"
+    },
+    {
+     "label": "Hẹn giờ",
+     "value": "1 / 4 / 8 giờ"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Màng lọc thô",
+     "stage": "1",
+     "cycle": "Vệ sinh 2–4 tuần",
+     "price": 0,
+     "desc": "Không cần thay."
+    },
+    {
+     "name": "Màng lọc bụi mịn",
+     "stage": "2",
+     "cycle": "4 tháng",
+     "price": 600000,
+     "desc": "Mã 3100989."
+    },
+    {
+     "name": "Màng lọc khử mùi",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1200000,
+     "desc": "Than hoạt tính, mã 3100987."
+    },
+    {
+     "name": "Màng lọc HEPA",
+     "stage": "4",
+     "cycle": "12 tháng",
+     "price": 1450000,
+     "desc": "Mã 3101004."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Nên chọn máy theo diện tích như thế nào?",
+     "a": "Chọn máy có diện tích sử dụng bằng hoặc lớn hơn diện tích phòng. Chỉ số CADR càng cao thì tốc độ làm sạch càng nhanh."
+    },
+    {
+     "q": "Màng lọc thô có cần thay không?",
+     "a": "Màng lọc thô không cần thay, chỉ cần vệ sinh 2–4 tuần/lần. Các màng lọc khác thay theo chu kỳ trong bảng màng lọc."
+    },
+    {
+     "q": "Máy có chạy êm vào ban đêm không?",
+     "a": "Có. Cảm biến ánh sáng tự chuyển chế độ ngủ, giảm tốc độ quạt và đèn khi phòng tối."
+    }
+   ]
+  },
+  {
+   "id": "classic-ap-1018f",
+   "slug": "classic-ap-1018f",
+   "visible": true,
+   "order": 14,
+   "category": "may-loc-khong-khi",
+   "stock": "in",
+   "thumb": "assets/img/products/classic-ap-1018f/main.svg",
+   "gallery": [
+    "assets/img/products/classic-ap-1018f/main.svg",
+    "assets/img/products/classic-ap-1018f/scene.svg",
+    "assets/img/products/classic-ap-1018f/detail.svg",
+    "assets/img/products/classic-ap-1018f/filter.svg"
+   ],
+   "ogImage": "assets/img/og/classic-ap-1018f.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 4,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc không khí Coway CLASSIC AP-1018F",
+   "shortName": "CLASSIC",
+   "model": "AP-1018F",
+   "colorName": "Trắng",
+   "badges": [
+    "GIÁ TỐT"
+   ],
+   "price": 15300000,
+   "rental": 530000,
+   "hs1": 2460000,
+   "hs2": 4920000,
+   "colors": [
+    {
+     "name": "Trắng",
+     "hex": "#f3f4f6",
+     "slug": "classic-ap-1018f"
+    }
+   ],
+   "summary": "Máy lọc không khí dáng mỏng chỉ sâu 18,3 cm, 4 lớp lọc với HEPA, cảm biến kép bụi và ánh sáng, công suất chỉ 38 W cho phòng tới 33 m².",
+   "expertComment": "Mỏng như một bức tranh treo tường — đặt sát tường phòng ngủ vẫn lọc hiệu quả.",
+   "hashtags": [
+    "#SiêuMỏng",
+    "#38W",
+    "#PhòngNgủ"
+   ],
+   "icons": [
+    {
+     "icon": "filter",
+     "label": "HEPA"
+    },
+    {
+     "icon": "sensor",
+     "label": "Cảm biến kép"
+    },
+    {
+     "icon": "eco",
+     "label": "ECO"
+    },
+    {
+     "icon": "moon",
+     "label": "Ngủ"
+    },
+    {
+     "icon": "lock",
+     "label": "Khóa"
+    }
+   ],
+   "highlights": [
+    "Thân máy sâu chỉ 183 mm",
+    "4 lớp lọc, giữ 99,99% vi khuẩn 0,01 µm",
+    "Cảm biến kép bụi và ánh sáng",
+    "Chế độ ECO tự chờ khi không khí sạch",
+    "Công suất 38 W, động cơ DC êm",
+    "Báo thay màng lọc, khóa trẻ em"
+   ],
+   "tags": [
+    "phong-nho",
+    "phong-ngu",
+    "gia-tot"
+   ],
+   "details": [
+    {
+     "title": "Mỏng gọn sát tường",
+     "desc": "Độ sâu 18,3 cm giúp máy đứng gọn bên đầu giường, bàn học mà không chiếm lối đi.",
+     "image": "assets/img/products/classic-ap-1018f/scene.svg"
+    },
+    {
+     "title": "Tự động thông minh",
+     "desc": "Cảm biến bụi chỉnh tốc độ quạt, cảm biến ánh sáng tắt đèn sau 3 phút phòng tối.",
+     "image": "assets/img/products/classic-ap-1018f/detail.svg"
+    },
+    {
+     "title": "4 lớp lọc với HEPA",
+     "desc": "Màng thô, bụi mịn, khử mùi và HEPA cho giấc ngủ trong lành.",
+     "image": "assets/img/products/classic-ap-1018f/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc HEPA",
+     "desc": "Màng HEPA giữ lại bụi siêu mịn, phấn hoa, lông thú và vi khuẩn kích thước rất nhỏ, mang lại không khí trong lành cho cả gia đình.",
+     "image": "assets/img/tech/hepa.svg",
+     "icon": "filter"
+    },
+    {
+     "title": "Cảm biến bụi & ánh sáng",
+     "desc": "Cảm biến đo nồng độ bụi theo thời gian thực, tự điều chỉnh tốc độ quạt; cảm biến ánh sáng chuyển sang chế độ ngủ khi tắt đèn.",
+     "image": "assets/img/tech/sensor.svg",
+     "icon": "sensor"
+    },
+    {
+     "title": "Động cơ DC êm ái",
+     "desc": "Động cơ DC tiết kiệm điện, vận hành êm, phù hợp phòng ngủ và không gian làm việc.",
+     "image": "assets/img/tech/dc.svg",
+     "icon": "motor"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "AP-1018F"
+    },
+    {
+     "label": "Diện tích sử dụng",
+     "value": "Tới 33 m²"
+    },
+    {
+     "label": "CADR",
+     "value": "5,1 m³/phút"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "376 × 641 × 183 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "7,25 kg"
+    },
+    {
+     "label": "Công suất",
+     "value": "38 W"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 60 Hz"
+    },
+    {
+     "label": "Độ ồn tối đa",
+     "value": "47,4 dB"
+    },
+    {
+     "label": "Tốc độ gió",
+     "value": "Yên tĩnh, 1, 2"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Màng lọc thô",
+     "stage": "1",
+     "cycle": "Vệ sinh 2–4 tuần",
+     "price": 0,
+     "desc": "Không cần thay."
+    },
+    {
+     "name": "Màng lọc bụi mịn",
+     "stage": "2",
+     "cycle": "4 tháng",
+     "price": 300000,
+     "desc": "Giữ bụi mịn."
+    },
+    {
+     "name": "Màng lọc khử mùi",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 850000,
+     "desc": "Khử mùi."
+    },
+    {
+     "name": "Màng lọc HEPA",
+     "stage": "4",
+     "cycle": "12 tháng",
+     "price": 900000,
+     "desc": "Giữ bụi siêu mịn, vi khuẩn."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Nên chọn máy theo diện tích như thế nào?",
+     "a": "Chọn máy có diện tích sử dụng bằng hoặc lớn hơn diện tích phòng. Chỉ số CADR càng cao thì tốc độ làm sạch càng nhanh."
+    },
+    {
+     "q": "Màng lọc thô có cần thay không?",
+     "a": "Màng lọc thô không cần thay, chỉ cần vệ sinh 2–4 tuần/lần. Các màng lọc khác thay theo chu kỳ trong bảng màng lọc."
+    },
+    {
+     "q": "Máy có chạy êm vào ban đêm không?",
+     "a": "Có. Cảm biến ánh sáng tự chuyển chế độ ngủ, giảm tốc độ quạt và đèn khi phòng tối."
+    }
+   ]
+  },
+  {
+   "id": "giant-ap-3018b",
+   "slug": "giant-ap-3018b",
+   "visible": true,
+   "order": 15,
+   "category": "may-loc-khong-khi",
+   "stock": "in",
+   "thumb": "assets/img/products/giant-ap-3018b/main.svg",
+   "gallery": [
+    "assets/img/products/giant-ap-3018b/main.svg",
+    "assets/img/products/giant-ap-3018b/scene.svg",
+    "assets/img/products/giant-ap-3018b/detail.svg",
+    "assets/img/products/giant-ap-3018b/filter.svg"
+   ],
+   "ogImage": "assets/img/og/giant-ap-3018b.jpg",
+   "video": "",
+   "featured": false,
+   "bestRank": 5,
+   "seoTitle": "",
+   "seoDescription": "",
+   "name": "Máy lọc không khí Coway GIANT AP-3018B",
+   "shortName": "GIANT",
+   "model": "AP-3018B",
+   "colorName": "Trắng – Xám",
+   "badges": [
+    "DOANH NGHIỆP"
+   ],
+   "price": 26200000,
+   "rental": 960000,
+   "hs1": 4380000,
+   "hs2": 8760000,
+   "colors": [
+    {
+     "name": "Trắng – Xám",
+     "hex": "#d9dce0",
+     "slug": "giant-ap-3018b"
+    }
+   ],
+   "summary": "Máy lọc không khí công suất lớn cho không gian tới 99 m² với CADR 12,74 m³/phút, tích hợp tới 14 màng lọc, quạt hút kép 4 mặt và bánh xe di chuyển.",
+   "expertComment": "Giải pháp cho showroom, lớp học, phòng họp lớn — một máy thay cho hai, ba máy thường.",
+   "hashtags": [
+    "#99m²",
+    "#14MàngLọc",
+    "#DoanhNghiệp"
+   ],
+   "icons": [
+    {
+     "icon": "wind",
+     "label": "4 mặt"
+    },
+    {
+     "icon": "pm",
+     "label": "PM2.5/10"
+    },
+    {
+     "icon": "filter",
+     "label": "14 màng"
+    },
+    {
+     "icon": "wheel",
+     "label": "Bánh xe"
+    },
+    {
+     "icon": "motor",
+     "label": "DC"
+    }
+   ],
+   "highlights": [
+    "Diện tích tới 99 m², CADR 12,74 m³/phút",
+    "Tích hợp tới 14 màng lọc",
+    "Quạt hút kép 4 mặt, động cơ DC",
+    "Hiển thị PM2.5 và PM10 bằng LED",
+    "Chế độ yên tĩnh theo ánh sáng phòng",
+    "2 bánh xe dễ di chuyển, tự ngắt khi mở nắp"
+   ],
+   "tags": [
+    "phong-lon",
+    "van-phong",
+    "doanh-nghiep",
+    "pm25"
+   ],
+   "details": [
+    {
+     "title": "Sức mạnh cho không gian lớn",
+     "desc": "CADR 12,74 m³/phút lọc sạch nhanh phòng họp, lớp học, showroom tới 99 m².",
+     "image": "assets/img/products/giant-ap-3018b/scene.svg"
+    },
+    {
+     "title": "Hiển thị PM2.5 và PM10",
+     "desc": "LED cho biết chất lượng không khí tức thời, 3 chế độ thông minh tự điều chỉnh.",
+     "image": "assets/img/products/giant-ap-3018b/detail.svg"
+    },
+    {
+     "title": "14 màng lọc trong một máy",
+     "desc": "Màng thô, 4 màng bụi mịn, 2 màng khử mùi và 4 màng siêu bụi mịn.",
+     "image": "assets/img/products/giant-ap-3018b/filter.svg"
+    }
+   ],
+   "techs": [
+    {
+     "title": "Màng lọc HEPA",
+     "desc": "Màng HEPA giữ lại bụi siêu mịn, phấn hoa, lông thú và vi khuẩn kích thước rất nhỏ, mang lại không khí trong lành cho cả gia đình.",
+     "image": "assets/img/tech/hepa.svg",
+     "icon": "filter"
+    },
+    {
+     "title": "Luồng gió đa hướng",
+     "desc": "Thiết kế hút – thổi tối ưu giúp luân chuyển không khí khắp phòng, lọc nhanh những góc khuất.",
+     "image": "assets/img/tech/airflow.svg",
+     "icon": "wind"
+    },
+    {
+     "title": "Cảm biến bụi & ánh sáng",
+     "desc": "Cảm biến đo nồng độ bụi theo thời gian thực, tự điều chỉnh tốc độ quạt; cảm biến ánh sáng chuyển sang chế độ ngủ khi tắt đèn.",
+     "image": "assets/img/tech/sensor.svg",
+     "icon": "sensor"
+    },
+    {
+     "title": "Động cơ DC êm ái",
+     "desc": "Động cơ DC tiết kiệm điện, vận hành êm, phù hợp phòng ngủ và không gian làm việc.",
+     "image": "assets/img/tech/dc.svg",
+     "icon": "motor"
+    },
+    {
+     "title": "Heart Service – chăm sóc tận nhà",
+     "desc": "Chuyên viên Cody của Coway đến tận nhà kiểm tra, vệ sinh và thay lõi lọc định kỳ để máy luôn vận hành như mới.",
+     "image": "assets/img/tech/cody.svg",
+     "icon": "tools"
+    }
+   ],
+   "specs": [
+    {
+     "label": "Model",
+     "value": "AP-3018B"
+    },
+    {
+     "label": "Diện tích sử dụng",
+     "value": "99 m²"
+    },
+    {
+     "label": "CADR",
+     "value": "12,74 m³/phút"
+    },
+    {
+     "label": "Kích thước (R×C×S)",
+     "value": "500 × 800 × 327 mm"
+    },
+    {
+     "label": "Trọng lượng",
+     "value": "20 kg"
+    },
+    {
+     "label": "Công suất",
+     "value": "50 W"
+    },
+    {
+     "label": "Điện áp",
+     "value": "220 V, 50 Hz"
+    },
+    {
+     "label": "Độ ồn tối đa",
+     "value": "49,9 dB"
+    },
+    {
+     "label": "Tốc độ gió",
+     "value": "Thấp, Trung bình, Cao, Turbo"
+    },
+    {
+     "label": "Cảm biến",
+     "value": "Bụi, ánh sáng"
+    }
+   ],
+   "filters": [
+    {
+     "name": "Màng lọc thô",
+     "stage": "1",
+     "cycle": "Vệ sinh 2–4 tuần",
+     "price": 0,
+     "desc": "Không cần thay."
+    },
+    {
+     "name": "Màng lọc bụi mịn ×4",
+     "stage": "2",
+     "cycle": "4 tháng",
+     "price": 520000,
+     "desc": "Giữ bụi mịn."
+    },
+    {
+     "name": "Màng lọc khử mùi ×2",
+     "stage": "3",
+     "cycle": "24 tháng",
+     "price": 1880000,
+     "desc": "Than hoạt tính."
+    },
+    {
+     "name": "Màng lọc siêu bụi mịn ×4",
+     "stage": "4",
+     "cycle": "12 tháng",
+     "price": 2360000,
+     "desc": "Giữ bụi siêu mịn."
+    }
+   ],
+   "faq": [
+    {
+     "q": "Nên chọn máy theo diện tích như thế nào?",
+     "a": "Chọn máy có diện tích sử dụng bằng hoặc lớn hơn diện tích phòng. Chỉ số CADR càng cao thì tốc độ làm sạch càng nhanh."
+    },
+    {
+     "q": "Màng lọc thô có cần thay không?",
+     "a": "Màng lọc thô không cần thay, chỉ cần vệ sinh 2–4 tuần/lần. Các màng lọc khác thay theo chu kỳ trong bảng màng lọc."
+    },
+    {
+     "q": "Máy có chạy êm vào ban đêm không?",
+     "a": "Có. Cảm biến ánh sáng tự chuyển chế độ ngủ, giảm tốc độ quạt và đèn khi phòng tối."
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "id": "may-loc-nuoc-ro-la-gi",
+   "slug": "may-loc-nuoc-ro-la-gi",
+   "order": 1,
+   "visible": true,
+   "title": "Máy lọc nước RO là gì? Vì sao phù hợp với nguồn nước tại Việt Nam",
+   "summary": "Màng RO với khe lọc 0,0001 µm giữ lại kim loại nặng, vi khuẩn và hóa chất — giải pháp nước uống trực tiếp an toàn cho gia đình.",
+   "content": "<p>RO (Reverse Osmosis – thẩm thấu ngược) là công nghệ dùng áp lực đẩy nước đi qua một màng bán thấm có khe lọc cực nhỏ, khoảng 0,0001 µm. Phân tử nước đi qua được, còn phần lớn ion kim loại nặng, vi khuẩn, virus và hóa chất hữu cơ bị giữ lại rồi theo dòng nước thải ra ngoài.</p><h2>Hệ lọc RO của Coway gồm những gì?</h2><p>Các dòng máy Coway thường có 4–5 cấp lọc: lõi <strong>Plus Neo-sense</strong> (lọc cặn + than hoạt tính trước) giữ cặn, rỉ sét, clo; <strong>màng RO</strong> loại bỏ kim loại nặng và vi sinh vật; lõi <strong>Plus Inno-sense</strong> khử mùi, cải thiện vị; và lõi <strong>kháng khuẩn</strong> trong bình chứa.</p><h2>Vì sao phù hợp nguồn nước Việt Nam?</h2><p>Nước máy và nước giếng ở nhiều khu vực có thể chứa cặn, clo dư, đá vôi hoặc kim loại. Hệ RO xử lý được đa dạng tạp chất, cho nước uống trực tiếp mà không cần đun sôi khi lõi được thay đúng chu kỳ.</p><h2>Lưu ý khi sử dụng</h2><ul><li>Thay lõi theo chu kỳ khuyến nghị của từng máy.</li><li>Kiểm tra áp lực nước đầu vào; nếu yếu, cân nhắc bơm tăng áp.</li><li>Đăng ký dịch vụ chăm sóc định kỳ để máy luôn vận hành ổn định.</li></ul>",
+   "image": "assets/img/news/n1.svg",
+   "date": "2026-12-12",
+   "category": "Kiến thức",
+   "tags": [
+    "RO",
+    "máy lọc nước"
+   ],
+   "author": "Coway Mall"
+  },
+  {
+   "id": "chon-may-loc-khong-khi-theo-dien-tich",
+   "slug": "chon-may-loc-khong-khi-theo-dien-tich",
+   "order": 2,
+   "visible": true,
+   "title": "Cách chọn máy lọc không khí theo diện tích phòng và chỉ số CADR",
+   "summary": "Diện tích sử dụng và CADR là hai thông số quan trọng nhất khi chọn máy lọc không khí. Bài viết giúp bạn chọn đúng ngay lần đầu.",
+   "content": "<p><strong>CADR</strong> (Clean Air Delivery Rate) cho biết lượng không khí sạch máy cung cấp mỗi phút. CADR càng cao, phòng càng nhanh sạch.</p><h2>Quy tắc chọn nhanh</h2><ul><li>Phòng ngủ dưới 35 m²: CLASSIC AP-1018F (tới 33 m², CADR 5,1 m³/phút).</li><li>Phòng 35–50 m²: STORM AP-1516D (49,5 m², CADR 8,2) hoặc TORNADO AP-1520C (50 m², CADR 7,1).</li><li>Không gian lớn: PLATFORM 600 AP-2318D (80 m², CADR 10,3) hoặc GIANT AP-3018B (99 m², CADR 12,74).</li></ul><h2>Đừng quên độ ồn và cảm biến</h2><p>Với phòng ngủ, ưu tiên máy có chế độ ngủ và cảm biến ánh sáng. Nhà có thú cưng hoặc hay nấu nướng nên chọn máy có cảm biến mùi và màng khử mùi.</p>",
+   "image": "assets/img/news/n2.svg",
+   "date": "2026-12-09",
+   "category": "Kiến thức",
+   "tags": [
+    "CADR",
+    "máy lọc không khí"
+   ],
+   "author": "Coway Mall"
+  },
+  {
+   "id": "thue-hay-mua-may-loc-nuoc",
+   "slug": "thue-hay-mua-may-loc-nuoc",
+   "order": 3,
+   "visible": true,
+   "title": "Thuê hay mua máy lọc nước Coway: lựa chọn nào hợp với bạn?",
+   "summary": "So sánh chi phí ban đầu, chi phí chăm sóc và sự tiện lợi giữa hình thức thuê theo tháng và mua đứt.",
+   "content": "<p>Coway cung cấp hai hình thức: <strong>thuê theo tháng</strong> và <strong>mua đứt</strong>. Mỗi cách có ưu điểm riêng.</p><h2>Thuê máy</h2><ul><li>Không cần trả trước khoản lớn.</li><li>Phí thuê đã gồm thay lõi và chăm sóc định kỳ.</li><li>Phù hợp gia đình muốn chi phí đều đặn, không lo bảo dưỡng.</li></ul><h2>Mua máy</h2><ul><li>Sở hữu máy ngay.</li><li>Có thể đăng ký Heart Service 1 hoặc 2 năm để được chăm sóc định kỳ.</li></ul><h2>Ví dụ với VILLAEM 3</h2><p>Giá mua 30.800.000₫; thuê 830.000₫/tháng (khoảng 27.700₫/ngày). Gói Heart Service cho khách mua: 3.540.000₫/năm hoặc 7.080.000₫/2 năm.</p><p>Liên hệ chuyên viên để được tính chi phí cụ thể theo nhu cầu của bạn.</p>",
+   "image": "assets/img/news/n3.svg",
+   "date": "2026-12-05",
+   "category": "Tư vấn",
+   "tags": [
+    "thuê máy",
+    "Heart Service"
+   ],
+   "author": "Coway Mall"
+  },
+  {
+   "id": "lich-thay-loi-loc-nuoc",
+   "slug": "lich-thay-loi-loc-nuoc",
+   "order": 4,
+   "visible": true,
+   "title": "Bao lâu nên thay lõi lọc nước? Lịch thay lõi chuẩn cho máy Coway",
+   "summary": "Thay lõi đúng hạn giúp nước luôn sạch và máy bền hơn. Đây là chu kỳ tham khảo cho từng loại lõi.",
+   "content": "<p>Mỗi lõi lọc có tuổi thọ khác nhau tùy chức năng:</p><ul><li><strong>Plus Neo-sense</strong>: 4–6 tháng.</li><li><strong>Pre-carbon</strong> (một số dòng): 12 tháng.</li><li><strong>Lõi kháng khuẩn</strong>: 12 tháng.</li><li><strong>Plus Inno-sense</strong>: 18 tháng.</li><li><strong>Màng RO</strong>: 24 tháng.</li></ul><h2>Dấu hiệu cần thay lõi</h2><p>Nước chảy chậm, có mùi lạ, vị thay đổi hoặc đã quá chu kỳ khuyến nghị. Khi dùng gói thuê hoặc Heart Service, Cody sẽ chủ động liên hệ thay lõi.</p>",
+   "image": "assets/img/news/n4.svg",
+   "date": "2026-11-28",
+   "category": "Kiến thức",
+   "tags": [
+    "lõi lọc"
+   ],
+   "author": "Coway Mall"
+  },
+  {
+   "id": "bui-min-pm25-mua-kho",
+   "slug": "bui-min-pm25-mua-kho",
+   "order": 5,
+   "visible": true,
+   "title": "Bụi mịn PM2.5 mùa khô: cách bảo vệ sức khỏe cả gia đình",
+   "summary": "Hiểu về bụi mịn PM2.5 và những thói quen đơn giản giúp không khí trong nhà trong lành hơn.",
+   "content": "<p>PM2.5 là các hạt bụi có đường kính từ 2,5 µm trở xuống, có thể đi sâu vào đường hô hấp. Vào mùa khô, nồng độ bụi mịn ở các đô thị lớn thường tăng.</p><h2>Giảm bụi mịn trong nhà</h2><ul><li>Theo dõi chỉ số chất lượng không khí, hạn chế mở cửa khi ô nhiễm cao.</li><li>Dùng máy lọc không khí có màng HEPA, đặt ở nơi thông thoáng.</li><li>Vệ sinh màng lọc thô 2–4 tuần/lần, thay màng theo chu kỳ.</li></ul>",
+   "image": "assets/img/news/n5.svg",
+   "date": "2026-11-20",
+   "category": "Sức khỏe",
+   "tags": [
+    "PM2.5",
+    "bụi mịn"
+   ],
+   "author": "Coway Mall"
+  },
+  {
+   "id": "heart-service-la-gi",
+   "slug": "heart-service-la-gi",
+   "order": 6,
+   "visible": true,
+   "title": "Heart Service là gì? Dịch vụ chăm sóc tận nhà của Coway",
+   "summary": "Chuyên viên Cody đến tận nhà kiểm tra, vệ sinh và thay lõi định kỳ — giúp máy luôn như mới.",
+   "content": "<p>Heart Service là gói chăm sóc định kỳ do chuyên viên <strong>Cody</strong> thực hiện. Mỗi lần ghé thăm, Cody sẽ kiểm tra tình trạng máy, vệ sinh các bộ phận và thay lõi/màng lọc khi đến hạn.</p><h2>Ai nên đăng ký?</h2><p>Khách hàng mua máy muốn được chăm sóc chuyên nghiệp. Khách thuê máy đã được bao gồm dịch vụ này trong phí thuê.</p><h2>Chi phí</h2><p>Tùy dòng máy, ví dụ gói 1 năm từ 2.460.000₫ (CINNAMON, CLASSIC) đến 4.380.000₫ (CORE, GIANT).</p>",
+   "image": "assets/img/news/n6.svg",
+   "date": "2026-11-12",
+   "category": "Dịch vụ",
+   "tags": [
+    "Heart Service",
+    "Cody"
+   ],
+   "author": "Coway Mall"
+  }
+ ],
+ "promotions": [
+  {
+   "id": "promo-thue",
+   "order": 1,
+   "visible": true,
+   "title": "Thuê máy lọc nước – miễn phí lắp đặt",
+   "summary": "Đăng ký thuê máy lọc nước trong tháng, miễn phí lắp đặt tiêu chuẩn tại nhà.",
+   "content": "<p>Áp dụng cho khách hàng đăng ký thuê mới qua Coway Mall. Chuyên viên sẽ liên hệ xác nhận lịch lắp đặt.</p><p>Chi tiết điều kiện vui lòng liên hệ hotline.</p>",
+   "image": "assets/img/promo/p1.svg",
+   "badge": "THUÊ MÁY",
+   "startDate": "2026-12-01",
+   "endDate": "2026-12-31",
+   "link": "#tu-van"
+  },
+  {
+   "id": "promo-heart",
+   "order": 2,
+   "visible": true,
+   "title": "Gói Heart Service 2 năm",
+   "summary": "Đã mua máy? Đăng ký Heart Service để Cody chăm sóc và thay lõi định kỳ tận nhà.",
+   "content": "<p>Gói 1 năm hoặc 2 năm, giá theo từng dòng máy (xem tại trang sản phẩm).</p>",
+   "image": "assets/img/promo/p2.svg",
+   "badge": "DỊCH VỤ",
+   "startDate": "2026-12-01",
+   "endDate": "2027-01-31",
+   "link": "chinh-sach.html#heart-service"
+  },
+  {
+   "id": "promo-air",
+   "order": 3,
+   "visible": true,
+   "title": "Mùa khô hanh – Lọc khí sạch",
+   "summary": "Tư vấn chọn máy lọc không khí theo diện tích phòng, kèm hướng dẫn đặt máy tối ưu.",
+   "content": "<p>Liên hệ để nhận tư vấn chọn máy phù hợp diện tích và nhu cầu.</p>",
+   "image": "assets/img/promo/p3.svg",
+   "badge": "AIR CARE",
+   "startDate": "2026-12-01",
+   "endDate": "2027-02-28",
+   "link": "danh-muc/may-loc-khong-khi.html"
+  }
+ ],
+ "reviews": [
+  {
+   "id": "r1",
+   "order": 1,
+   "visible": true,
+   "sample": true,
+   "name": "Khách hàng mẫu A",
+   "product": "villaem-3-chp-7320l-g",
+   "rating": 5,
+   "content": "Đây là đánh giá mẫu để minh họa giao diện. Hãy thay bằng đánh giá thật của khách hàng trong trang quản trị.",
+   "date": "2026-12-10",
+   "highlight": true
+  },
+  {
+   "id": "r2",
+   "order": 2,
+   "visible": true,
+   "sample": true,
+   "name": "Khách hàng mẫu B",
+   "product": "platform-600-ap-2318d",
+   "rating": 5,
+   "content": "Đánh giá mẫu – nội dung minh họa bố cục thẻ đánh giá trên trang chủ.",
+   "date": "2026-12-08",
+   "highlight": true
+  },
+  {
+   "id": "r3",
+   "order": 3,
+   "visible": true,
+   "sample": true,
+   "name": "Khách hàng mẫu C",
+   "product": "ais-chpi-7520l-w",
+   "rating": 5,
+   "content": "Đánh giá mẫu – khách hàng có thể gửi đánh giá thật tại trang Đánh giá, quản trị viên duyệt trước khi hiển thị.",
+   "date": "2026-12-05",
+   "highlight": true
+  },
+  {
+   "id": "r4",
+   "order": 4,
+   "visible": true,
+   "sample": true,
+   "name": "Khách hàng mẫu D",
+   "product": "cinnamon-p-6320r",
+   "rating": 4,
+   "content": "Đánh giá mẫu – nội dung sẽ được thay bằng phản hồi thực tế.",
+   "date": "2026-12-01",
+   "highlight": true
+  }
+ ],
+ "faqs": [
+  {
+   "id": "f1",
+   "order": 1,
+   "visible": true,
+   "group": "Thuê & mua",
+   "q": "Thuê máy lọc nước Coway gồm những gì?",
+   "a": "Phí thuê hằng tháng đã bao gồm lắp đặt, thay lõi lọc theo chu kỳ và dịch vụ chăm sóc định kỳ tại nhà của chuyên viên Cody. Khách hàng không phải trả trước một khoản lớn."
+  },
+  {
+   "id": "f2",
+   "order": 2,
+   "visible": true,
+   "group": "Thuê & mua",
+   "q": "Mua máy rồi có được chăm sóc định kỳ không?",
+   "a": "Có. Khách mua máy có thể đăng ký gói Heart Service 1 năm hoặc 2 năm; giá gói khác nhau theo từng dòng máy và được ghi tại trang chi tiết sản phẩm."
+  },
+  {
+   "id": "f3",
+   "order": 3,
+   "visible": true,
+   "group": "Sản phẩm",
+   "q": "Nước từ máy lọc RO Coway có uống trực tiếp được không?",
+   "a": "Có. Hệ thống lọc RO với màng 0,0001 µm loại bỏ kim loại nặng, hóa chất hữu cơ, vi khuẩn và vi sinh vật, nước có thể uống trực tiếp khi lõi lọc được thay đúng chu kỳ."
+  },
+  {
+   "id": "f4",
+   "order": 4,
+   "visible": true,
+   "group": "Sản phẩm",
+   "q": "Bao lâu cần thay lõi lọc nước?",
+   "a": "Thông thường lõi Neo-sense thay 4–6 tháng, lõi Inno-sense 18 tháng, màng RO 24 tháng, lõi kháng khuẩn 12 tháng. Chu kỳ cụ thể xem tại bảng lõi lọc của từng máy."
+  },
+  {
+   "id": "f5",
+   "order": 5,
+   "visible": true,
+   "group": "Sản phẩm",
+   "q": "Chọn máy lọc không khí theo diện tích thế nào?",
+   "a": "Chọn máy có diện tích sử dụng lớn hơn hoặc bằng diện tích phòng: CLASSIC tới 33 m², STORM và TORNADO khoảng 50 m², PLATFORM 600 tới 80 m², GIANT tới 99 m²."
+  },
+  {
+   "id": "f6",
+   "order": 6,
+   "visible": true,
+   "group": "Dịch vụ",
+   "q": "Áp lực nước yếu có lắp được máy lọc nước không?",
+   "a": "Được. Một số dòng có bơm tăng áp tích hợp (như CINNAMON). Với máy yêu cầu áp lực trên 20 PSI như AIS, có thể lắp thêm bơm tăng áp Coway PU-500."
+  },
+  {
+   "id": "f7",
+   "order": 7,
+   "visible": true,
+   "group": "Dịch vụ",
+   "q": "Coway có showroom ở đâu?",
+   "a": "Coway Vina có văn phòng và showroom tại TP. Hồ Chí Minh và Hà Nội. Xem địa chỉ chi tiết tại trang Liên hệ."
+  },
+  {
+   "id": "f8",
+   "order": 8,
+   "visible": true,
+   "group": "Dịch vụ",
+   "q": "Đăng ký tư vấn có mất phí không?",
+   "a": "Hoàn toàn miễn phí. Bạn chỉ cần để lại họ tên và số điện thoại, chuyên viên sẽ gọi lại trong giờ làm việc."
+  }
+ ],
+ "showrooms": [
+  {
+   "id": "s1",
+   "order": 1,
+   "visible": true,
+   "name": "Trụ sở TP. Hồ Chí Minh",
+   "address": "Tầng 9, Tòa nhà văn phòng Phượng Long 2, 16 Nguyễn Trường Tộ, Phường Xóm Chiếu, TP. Hồ Chí Minh",
+   "phone": "1800 556 892",
+   "hours": "Thứ 2 – Thứ 6: 08:00 – 17:30",
+   "mapEmbed": ""
+  },
+  {
+   "id": "s2",
+   "order": 2,
+   "visible": true,
+   "name": "Trụ sở Hà Nội",
+   "address": "B2-3/N04, Số 17/137 Việt Hưng, Phường Việt Hưng, Hà Nội",
+   "phone": "1800 556 892",
+   "hours": "Thứ 2 – Thứ 6: 08:00 – 17:30",
+   "mapEmbed": ""
+  },
+  {
+   "id": "s3",
+   "order": 3,
+   "visible": true,
+   "name": "Văn phòng Hà Nội",
+   "address": "Tầng 19, Tháp B, Tòa nhà Sông Đà, Số 18 Phạm Hùng, Phường Từ Liêm, Hà Nội",
+   "phone": "1800 556 892",
+   "hours": "Thứ 2 – Thứ 6: 08:00 – 17:30",
+   "mapEmbed": ""
+  }
+ ],
+ "pages": [
+  {
+   "id": "heart-service",
+   "order": 1,
+   "visible": true,
+   "title": "Heart Service – Dịch vụ chăm sóc định kỳ",
+   "content": "<p>Heart Service là dịch vụ chăm sóc định kỳ tại nhà do chuyên viên Cody của Coway thực hiện: kiểm tra, vệ sinh, thay lõi lọc/màng lọc theo chu kỳ để máy luôn hoạt động hiệu quả.</p><ul><li>Khách thuê máy: dịch vụ đã bao gồm trong phí thuê.</li><li>Khách mua máy: đăng ký gói 1 năm hoặc 2 năm, giá theo từng dòng máy.</li></ul>"
+  },
+  {
+   "id": "dieu-khoan-thue",
+   "order": 2,
+   "visible": true,
+   "title": "Điều khoản thuê máy",
+   "content": "<p>Hợp đồng thuê quy định thời hạn, phí thuê hằng tháng và phạm vi dịch vụ chăm sóc. Từ 01/08/2026, kỳ thanh toán đầu tiên tính đủ một tháng, kỳ thứ hai thu phần ngày sử dụng của kỳ đầu; tổng giá trị hợp đồng không thay đổi.</p><p>Vui lòng đọc kỹ hợp đồng trước khi ký và liên hệ hotline nếu cần giải đáp.</p>"
+  },
+  {
+   "id": "bao-hanh",
+   "order": 3,
+   "visible": true,
+   "title": "Chính sách bảo hành",
+   "content": "<p>Sản phẩm được bảo hành theo chính sách bảo hành và đăng ký của Coway Vina. Vui lòng giữ hóa đơn/hợp đồng và liên hệ hotline khi cần hỗ trợ.</p>"
+  },
+  {
+   "id": "giao-hang",
+   "order": 4,
+   "visible": true,
+   "title": "Giao hàng & Lắp đặt",
+   "content": "<p>Sản phẩm được giao và lắp đặt tận nơi bởi kỹ thuật viên. Website không thu tiền trực tuyến; thanh toán được thực hiện sau khi xác nhận đơn hàng với chuyên viên.</p>"
+  },
+  {
+   "id": "bao-mat",
+   "order": 5,
+   "visible": true,
+   "title": "Chính sách bảo vệ dữ liệu cá nhân",
+   "content": "<p>Thông tin bạn cung cấp (họ tên, số điện thoại, nhu cầu) chỉ được dùng để tư vấn sản phẩm và được lưu trữ tối đa 90 ngày kể từ ngày đăng ký, trừ khi phát sinh hợp đồng. Bạn có quyền yêu cầu xem, sửa hoặc xóa thông tin bất kỳ lúc nào qua hotline hoặc email.</p>"
+  },
+  {
+   "id": "dieu-khoan-su-dung",
+   "order": 6,
+   "visible": true,
+   "title": "Điều khoản sử dụng website",
+   "content": "<p>Thông tin sản phẩm, giá bán và giá thuê trên website mang tính tham khảo và có thể thay đổi theo chính sách của Coway Vina tại từng thời điểm.</p>"
+  },
+  {
+   "id": "tu-choi-email",
+   "order": 7,
+   "visible": true,
+   "title": "Từ chối thu thập email trái phép",
+   "content": "<p>Nghiêm cấm sử dụng chương trình tự động hoặc thiết bị kỹ thuật để thu thập địa chỉ email đăng trên website này khi chưa được cho phép.</p>"
+  }
+ ]
+}
